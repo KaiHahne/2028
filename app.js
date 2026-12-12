@@ -8,7 +8,7 @@ function quarterActions(months) {
   const out = [];
   months.forEach((m, mi) => {
     for (let d = 1; d <= 30; d++) {
-      const task = m.tasks[(d - 1) % m.tasks.length].replace("{n}", String(d));
+      const task = m.tasks[(d - 1) % m.tasks.length].replaceAll("{n}", String(d));
       out.push("Monat " + (mi + 1) + ", Tag " + d + " – " + m.theme + ": " + task);
     }
   });
@@ -27,46 +27,46 @@ const DEFAULT_STATE = {
         {
           theme: "Recherche",
           tasks: [
-            "Recherchiere {n} Unternehmen deiner Zielgruppe und welche Töpfe sie bereits nutzen.",
-            "Vergleiche {n} Fördertöpfe nach Fördersumme und Antragshürde.",
-            "Notiere {n} Fallstricke (Ausschlusskriterien), die reines Scraping übersieht.",
-            "Finde {n} Wettbewerber-Angebote und deren Lücken.",
-            "Sammle {n} Stimmen aus Netzwerken zum Thema Förder-Frust.",
-            "Prüfe {n} Töpfe auf Antragsfrist 2027.",
-            "Erstelle eine Rangliste: Topf {n} nach Rentabilität für die Zielgruppe.",
-            "Recherchiere {n} neue Förderprogramme, die 2027 starten.",
-            "Bewerte {n} Töpfe mit einer Skala für Passgenauigkeit.",
-            "Dokumentiere {n} Erkenntnisse in deiner Datenbank."
+            "Recherchiere {n} Unternehmen deiner Zielgruppe und welche Töpfe sie bereits nutzen. Deliverable: {n} Einträge (Name + genutzter Topf) in der Datenbank.",
+            "Vergleiche {n} Fördertöpfe nach Fördersumme und Antragshürde. Deliverable: Tabelle mit {n} Töpfen inkl. Fördersumme und Hürde.",
+            "Notiere {n} Fallstricke (Ausschlusskriterien), die reines Scraping übersieht. Deliverable: {n} dokumentierte Fallstricke pro relevantem Topf.",
+            "Finde {n} Wettbewerber-Angebote und deren Lücken. Deliverable: {n} analysierte Angebote mit je 1 erkannter Lücke.",
+            "Sammle {n} Stimmen aus Netzwerken zum Thema Förder-Frust. Deliverable: {n} dokumentierte Zitate oder Notizen.",
+            "Prüfe {n} Töpfe auf Antragsfrist 2027. Deliverable: {n} Töpfe mit eingetragener Frist.",
+            "Erstelle eine Rangliste der Töpfe nach Rentabilität für die Zielgruppe. Deliverable: Rangliste mit {n} Töpfen und Punktbewertung.",
+            "Recherchiere {n} neue Förderprogramme, die 2027 starten. Deliverable: {n} Programm-Steckbriefe.",
+            "Bewerte {n} Töpfe mit einer Skala (1–5) für Passgenauigkeit. Deliverable: {n} Bewertungen pro Topf.",
+            "Dokumentiere {n} Erkenntnisse in deiner Datenbank. Deliverable: {n} neue oder verfeinerte Datenbank-Einträge."
           ]
         },
         {
           theme: "Struktur und Definition",
           tasks: [
-            "Formuliere die Nischen-Definition weiter – Version {n}.",
-            "Definiere {n} klare Ausschlusskriterien für kaOi.",
-            "Erstelle eine One-Pager-Skizze für {n} Kundensegmente.",
-            "Gewichte {n} Töpfe nach Aufwand und Ertrag.",
-            "Schreibe {n} Sätze für dein Leistungsversprechen.",
-            "Baue eine Tabelle: Kundensegment × rentabelster Topf ({n} Einträge).",
-            "Teste {n} Formulierungen deiner Positionierung im Gespräch.",
-            "Erstelle {n} Kurzbeschreibungen für deine Top-Töpfe.",
-            "Prüfe {n} Begriffe auf Konformität mit Förder-Richtlinien.",
-            "Aktualisiere dein Angebot mit {n} neuen Erkenntnissen."
+            "Formuliere die Nischen-Definition weiter – Version {n}. Deliverable: 1 aktualisierter Definitionssatz (max. 25 Wörter).",
+            "Definiere {n} klare Ausschlusskriterien für kaOi. Deliverable: Liste mit {n} Kriterien.",
+            "Erstelle eine One-Pager-Skizze für {n} Kundensegmente. Deliverable: {n} Skizzen.",
+            "Gewichte {n} Töpfe nach Aufwand und Ertrag. Deliverable: Gewichtung (1–5) für {n} Töpfe.",
+            "Schreibe {n} Sätze für dein Leistungsversprechen. Deliverable: {n} Formulierungen im Dokument.",
+            "Baue eine Tabelle Kundensegment × rentabelster Topf. Deliverable: Tabelle mit {n} Zeilen.",
+            "Teste {n} Formulierungen deiner Positionierung im Gespräch. Deliverable: {n} Gesprächsnotizen mit Feedback.",
+            "Erstelle {n} Kurzbeschreibungen für deine Top-Töpfe. Deliverable: {n} Texte à max. 80 Wörter.",
+            "Prüfe {n} Begriffe auf Konformität mit Förder-Richtlinien. Deliverable: {n} geprüfte Begriffe mit Quellenangabe.",
+            "Aktualisiere dein Angebot mit {n} neuen Erkenntnissen. Deliverable: {n} Änderungen im Angebotsdokument."
           ]
         },
         {
           theme: "Sichtbarkeit und Kontakt",
           tasks: [
-            "Veröffentliche Beitrag {n} zu einem Fördertopf deiner Nische.",
-            "Führe {n} Gespräche mit potenziellen Kunden.",
-            "Verschicke {n} personalisierte Nachrichten an Zielkontakte.",
-            "Baue {n} neue Kontakte in relevanten Netzwerken auf.",
-            "Halte {n} Kurzbeiträge in Kammern oder Verbänden.",
-            "Sammle {n} Kontaktdaten potenzieller Kunden (DSGVO-konform).",
-            "Teste {n} Betreffzeilen für Cold-Outreach.",
-            "Organisiere ein kleines Online-Event zu Fördertöpfen (Thema {n}).",
-            "Bitte {n} Kontakte um Feedback zu deinem Auftritt.",
-            "Dokumentiere {n} Learnings für den Q1-Review."
+            "Veröffentliche Beitrag {n} zu einem Fördertopf deiner Nische. Deliverable: 1 Live-Link zum Beitrag.",
+            "Führe {n} Gespräche mit potenziellen Kunden. Deliverable: {n} Gesprächsprotokolle.",
+            "Verschicke {n} personalisierte Nachrichten an Zielkontakte. Deliverable: {n} versendete Nachrichten samt Antworten.",
+            "Baue {n} neue Kontakte in relevanten Netzwerken auf. Deliverable: {n} neue Kontakte in der Kontaktliste.",
+            "Halte {n} Kurzbeiträge in Kammern oder Verbänden. Deliverable: {n} gehaltene Beiträge mit Nachweis.",
+            "Sammle {n} Kontaktdaten potenzieller Kunden (DSGVO-konform). Deliverable: {n} Einträge im CRM.",
+            "Teste {n} Betreffzeilen für Cold-Outreach. Deliverable: {n} getestete Varianten mit Öffnungsrate.",
+            "Organisiere ein kleines Online-Event zu Fördertöpfen (Thema {n}). Deliverable: 1 Event mit {n} Anmeldungen.",
+            "Bitte {n} Kontakte um Feedback zu deinem Auftritt. Deliverable: {n} eingeholte Feedbacks.",
+            "Dokumentiere {n} Learnings für den Q1-Review. Deliverable: {n} Einträge im Review-Dokument."
           ]
         }
       ])
@@ -81,46 +81,46 @@ const DEFAULT_STATE = {
         {
           theme: "Kuratierte Datenbank",
           tasks: [
-            "Erweitere die manuell geprüfte Datenbank um {n} Töpfe.",
-            "Prüfe {n} Konditionen händisch auf Aktualität.",
-            "Dokumentiere {n} Fallstricke pro Topf.",
-            "Erfasse {n} Antragsfristen mit Puffer.",
-            "Bewerte {n} Töpfe nach Prüfaufwand.",
-            "Erstelle {n} Checklisten pro Topf.",
-            "Kontrolliere {n} Einträge auf Dubletten.",
-            "Erfasse {n} Quellenangaben pro Topf.",
-            "Markiere {n} Töpfe als öffentlich bzw. nicht öffentlich.",
-            "Review: {n} Datenbank-Einträge auf Vollständigkeit prüfen."
+            "Erweitere die manuell geprüfte Datenbank um {n} Töpfe. Deliverable: {n} neue geprüfte Einträge.",
+            "Prüfe {n} Konditionen händisch auf Aktualität. Deliverable: {n} aktualisierte Konditionen mit Prüfdatum.",
+            "Dokumentiere {n} Fallstricke pro Topf. Deliverable: {n} Fallstricke in der Datenbank.",
+            "Erfasse {n} Antragsfristen mit internem Puffer. Deliverable: {n} Fristen inkl. Puffer.",
+            "Bewerte {n} Töpfe nach Prüfaufwand. Deliverable: Aufwandsschätzung in Minuten für {n} Töpfe.",
+            "Erstelle {n} Checklisten pro Topf. Deliverable: {n} Checklisten.",
+            "Kontrolliere {n} Einträge auf Dubletten. Deliverable: {n} bereinigte Einträge.",
+            "Erfasse {n} Quellenangaben pro Topf. Deliverable: {n} Quellenlinks.",
+            "Markiere {n} Töpfe als öffentlich bzw. nicht öffentlich. Deliverable: {n} entsprechend markierte Einträge.",
+            "Review: {n} Datenbank-Einträge auf Vollständigkeit prüfen. Deliverable: {n} geprüfte Einträge mit Checkdatum."
           ]
         },
         {
           theme: "Partnerschaften",
           tasks: [
-            "Recherchiere {n} potenzielle Partner (Förderberater, Kammern, Banken).",
-            "Kontaktiere {n} potenzielle Partner mit einem Kooperationsangebot.",
-            "Führe {n} Erstgespräche mit Partnern.",
-            "Definiere {n} Kooperationsmodelle (Provision, Exklusivität).",
-            "Teste {n} Pitch-Formulierungen für Partnerschaften.",
-            "Dokumentiere {n} Partner-Feedbacks.",
-            "Schließe {n} Absichtserklärungen (LoI) ab.",
-            "Erstelle {n} gemeinsame Dokumente (z. B. Topf-Übersichten).",
-            "Vereinbare {n} regelmäßige Austauschtermine.",
-            "Bewerte {n} Partnerschaften nach Nutzen."
+            "Recherchiere {n} potenzielle Partner (Förderberater, Kammern, Banken). Deliverable: {n} Partner-Profile.",
+            "Kontaktiere {n} potenzielle Partner mit einem Kooperationsangebot. Deliverable: {n} versendete Angebote.",
+            "Führe {n} Erstgespräche mit Partnern. Deliverable: {n} Gesprächsprotokolle.",
+            "Definiere {n} Kooperationsmodelle (Provision, Exklusivität). Deliverable: {n} Modellbeschreibungen.",
+            "Teste {n} Pitch-Formulierungen für Partnerschaften. Deliverable: {n} Varianten mit Resonanz.",
+            "Dokumentiere {n} Partner-Feedbacks. Deliverable: {n} Feedback-Einträge.",
+            "Schließe {n} Absichtserklärungen (LoI) ab. Deliverable: {n} unterschriebene LoI.",
+            "Erstelle {n} gemeinsame Dokumente (z. B. Topf-Übersichten). Deliverable: {n} Dokumente im gemeinsamen Ablageort.",
+            "Vereinbare {n} regelmäßige Austauschtermine. Deliverable: {n} Termine im Kalender.",
+            "Bewerte {n} Partnerschaften nach Nutzen. Deliverable: Nutzenbewertung für {n} Partner."
           ]
         },
         {
           theme: "Service-Moat und Prozesse",
           tasks: [
-            "Teste die 24h-Erstbewertung an {n} Beispielfällen.",
-            "Miss und optimiere {n} Durchlaufzeiten.",
-            "Erstelle {n} Standard-Antworten für häufige Fragen.",
-            "Definiere {n} Qualitätskriterien für Bewertungen.",
-            "Baue {n} Templates für Antragsunterlagen.",
-            "Dokumentiere {n} Lessons Learned pro Fall.",
-            "Erstelle eine Übersicht: rentabelster Topf pro Segment ({n} Einträge).",
-            "Teste {n} Kommunikationskanäle mit Kunden.",
-            "Hole {n} Kundenfeedbacks zur Bewertung ein.",
-            "Review: {n} Verbesserungen für Q3 festhalten."
+            "Teste die 24h-Erstbewertung an {n} Beispielfällen. Deliverable: {n} gemessene Durchlaufzeiten.",
+            "Miss und optimiere {n} Durchlaufzeiten. Deliverable: {n} optimierte Zeiten unter 24h.",
+            "Erstelle {n} Standard-Antworten für häufige Fragen. Deliverable: {n} Textbausteine.",
+            "Definiere {n} Qualitätskriterien für Bewertungen. Deliverable: {n} Kriterien im Qualitätsdokument.",
+            "Baue {n} Templates für Antragsunterlagen. Deliverable: {n} Templates.",
+            "Dokumentiere {n} Lessons Learned pro Fall. Deliverable: {n} Einträge im Lessons-Dokument.",
+            "Erstelle eine Übersicht rentabelster Topf pro Segment. Deliverable: Tabelle mit {n} Segmenten.",
+            "Teste {n} Kommunikationskanäle mit Kunden. Deliverable: {n} Kanal-Tests mit Ergebnis.",
+            "Hole {n} Kundenfeedbacks zur Bewertung ein. Deliverable: {n} Feedbacks (Note 1–5).",
+            "Review: {n} Verbesserungen für Q3 festhalten. Deliverable: {n} priorisierte Maßnahmen."
           ]
         }
       ])
@@ -135,46 +135,46 @@ const DEFAULT_STATE = {
         {
           theme: "Angebot und Outreach",
           tasks: [
-            "Verschicke {n} personalisierte Angebote.",
-            "Führe {n} Erstgespräche.",
-            "Optimiere {n} Angebots-Vorlagen.",
-            "Recherchiere {n} neue Leads.",
-            "Teste {n} Kanäle für die Kundengewinnung.",
-            "Dokumentiere {n} Einwände und deine Antworten darauf.",
-            "Erstelle {n} Case-Study-Skizzen.",
-            "Frage {n} Interessenten nach ihrem dringendsten Förderbedarf.",
-            "Verfeinere {n} Preismodelle.",
-            "Sende {n} Follow-ups nach."
+            "Verschicke {n} personalisierte Angebote. Deliverable: {n} Angebote mit Versanddatum.",
+            "Führe {n} Erstgespräche. Deliverable: {n} Protokolle mit vereinbartem nächsten Schritt.",
+            "Optimiere {n} Angebots-Vorlagen. Deliverable: {n} überarbeitete Versionen.",
+            "Recherchiere {n} neue Leads. Deliverable: {n} qualifizierte Leads im CRM.",
+            "Teste {n} Kanäle für die Kundengewinnung. Deliverable: {n} Kanäle mit Conversion-Rate.",
+            "Dokumentiere {n} Einwände und deine Antworten darauf. Deliverable: {n} FAQ-Einträge.",
+            "Erstelle {n} Case-Study-Skizzen. Deliverable: {n} Skizzen.",
+            "Frage {n} Interessenten nach ihrem dringendsten Förderbedarf. Deliverable: {n} Bedarfsnotizen.",
+            "Verfeinere {n} Preismodelle. Deliverable: {n} Kalkulationen.",
+            "Sende {n} Follow-ups nach. Deliverable: {n} Follow-ups mit Antwortquote."
           ]
         },
         {
           theme: "Abschluss und Bewilligung",
           tasks: [
-            "Schließe {n} neue Kundenverträge ab.",
-            "Begleite {n} Anträge bis zur Bewilligung.",
-            "Dokumentiere {n} Bewilligungsdaten.",
-            "Frage {n} Kunden nach Weiterempfehlungen.",
-            "Erstelle {n} anonymisierte Case Studies.",
-            "Analysiere {n} Ablehnungsgründe.",
-            "Optimiere {n} Antragstexte basierend auf Feedback.",
-            "Baue {n} Workflows für wiederkehrende Anträge.",
-            "Halte {n} Status-Calls mit Kunden.",
-            "Berechne {n} Kennzahlen (Erfolgsquote, durchschnittlicher Förderbetrag)."
+            "Schließe {n} neue Kundenverträge ab. Deliverable: {n} unterschriebene Verträge.",
+            "Begleite {n} Anträge bis zur Bewilligung. Deliverable: {n} abgeschlossene Antragsprozesse.",
+            "Dokumentiere {n} Bewilligungsdaten. Deliverable: {n} Einträge in der Statistik.",
+            "Frage {n} Kunden nach Weiterempfehlungen. Deliverable: {n} gewonnene Empfehlungen oder Introductions.",
+            "Erstelle {n} anonymisierte Case Studies. Deliverable: {n} freigegebene Case Studies.",
+            "Analysiere {n} Ablehnungsgründe. Deliverable: {n} kategorisierte Gründe.",
+            "Optimiere {n} Antragstexte basierend auf Feedback. Deliverable: {n} überarbeitete Textbausteine.",
+            "Baue {n} Workflows für wiederkehrende Anträge. Deliverable: {n} dokumentierte Workflows.",
+            "Halte {n} Status-Calls mit Kunden. Deliverable: {n} Calls mit Protokoll.",
+            "Berechne {n} Kennzahlen (Erfolgsquote, durchschnittlicher Förderbetrag). Deliverable: {n} Kennzahlen im Dashboard."
           ]
         },
         {
           theme: "Sichtbarkeit und Skalierung",
           tasks: [
-            "Veröffentliche {n} Case Studies.",
-            "Gewinne {n} Empfehlungen durch Bestandskunden.",
-            "Erhöhe deine Reichweite um {n} relevante Kontakte.",
-            "Veranstalte {n} Beiträge oder Webinare zu Förderthemen.",
-            "Sammle {n} Bewertungen und Testimonials.",
-            "Teste {n} neue Preis- oder Abo-Modelle.",
-            "Analysiere {n} Kunden nach Segment und Topf.",
-            "Dokumentiere {n} Best Practices.",
-            "Plane {n} nächste Ausbauschritte.",
-            "Review: {n} Learnings für Q4."
+            "Veröffentliche {n} Case Studies. Deliverable: {n} Live-Links.",
+            "Gewinne {n} Empfehlungen durch Bestandskunden. Deliverable: {n} gewonnene Empfehlungen.",
+            "Erhöhe deine Reichweite um {n} relevante Kontakte. Deliverable: {n} neue Follower oder Kontakte.",
+            "Veranstalte {n} Beiträge oder Webinare zu Förderthemen. Deliverable: {n} Events mit Teilnehmerzahl.",
+            "Sammle {n} Bewertungen und Testimonials. Deliverable: {n} Testimonials.",
+            "Teste {n} neue Preis- oder Abo-Modelle. Deliverable: {n} Modelltests mit Ergebnis.",
+            "Analysiere {n} Kunden nach Segment und Topf. Deliverable: {n} Segmente in der Auswertung.",
+            "Dokumentiere {n} Best Practices. Deliverable: {n} dokumentierte Practices.",
+            "Plane {n} nächste Ausbauschritte. Deliverable: {n} Maßnahmen mit Verantwortlichem.",
+            "Review: {n} Learnings für Q4. Deliverable: {n} Einträge im Review-Dokument."
           ]
         }
       ])
@@ -189,46 +189,46 @@ const DEFAULT_STATE = {
         {
           theme: "Skalierung",
           tasks: [
-            "Gewinne {n} Neukunden über dein Netzwerk.",
-            "Baue {n} wiederkehrende Umsatzströme auf.",
-            "Verhandle {n} Rahmenverträge mit Partnern.",
-            "Skaliere {n} Prozesse (Templates, Checklisten).",
-            "Prüfe {n} Unterstützungsbedarf (z. B. Einstellung).",
-            "Analysiere {n} Kundensegmente nach Rentabilität.",
-            "Optimiere {n} Marketing-Maßnahmen.",
-            "Dokumentiere {n} Standardabläufe.",
-            "Setze {n} Ziele für 2028.",
-            "Review: {n} KPIs des Jahres."
+            "Gewinne {n} Neukunden über dein Netzwerk. Deliverable: {n} neue Verträge.",
+            "Baue {n} wiederkehrende Umsatzströme auf. Deliverable: {n} aktive Abo- oder Wartungsverträge.",
+            "Verhandle {n} Rahmenverträge mit Partnern. Deliverable: {n} dokumentierte Konditionen.",
+            "Skaliere {n} Prozesse (Templates, Checklisten). Deliverable: {n} dokumentierte Abläufe.",
+            "Prüfe {n} Unterstützungsbedarf (z. B. Einstellung). Deliverable: {n} Entscheidungen mit Begründung.",
+            "Analysiere {n} Kundensegmente nach Rentabilität. Deliverable: {n} Segment-Rentabilitäten.",
+            "Optimiere {n} Marketing-Maßnahmen. Deliverable: {n} Maßnahmen mit ROI.",
+            "Dokumentiere {n} Standardabläufe. Deliverable: {n} SOPs.",
+            "Setze {n} Ziele für 2028. Deliverable: {n} formulierte SMART-Ziele.",
+            "Review: {n} KPIs des Jahres. Deliverable: {n} KPIs mit Zielerreichungsgrad in %."
           ]
         },
         {
           theme: "Moat-Nachweis",
           tasks: [
-            "Verhandle {n} Exklusiv-Partnerschaften.",
-            "Veröffentliche {n} Bewilligungsquoten als Vertrauensbeweis.",
-            "Analysiere {n} Moats nach Kopierbarkeit durch Wettbewerber.",
-            "Erweitere {n} proprietäre Datenquellen.",
-            "Dokumentiere {n} Alleinstellungsmerkmale.",
-            "Sichere {n} rechtliche Grundlagen (Verträge, DSGVO).",
-            "Baue {n} Feedback-Loops mit Kunden aus.",
-            "Teste {n} neue Moat-Ideen als Pilot.",
-            "Vergleiche {n} Wettbewerbsangebote.",
-            "Review: {n} Moat-Elemente auf Wirksamkeit."
+            "Verhandle {n} Exklusiv-Partnerschaften. Deliverable: {n} Exklusivvereinbarungen.",
+            "Veröffentliche {n} Bewilligungsquoten als Vertrauensbeweis. Deliverable: {n} veröffentlichte Kennzahlen.",
+            "Analysiere {n} Moats nach Kopierbarkeit durch Wettbewerber. Deliverable: {n} Bewertungen (1–5).",
+            "Erweitere {n} proprietäre Datenquellen. Deliverable: {n} neue Datenquellen.",
+            "Dokumentiere {n} Alleinstellungsmerkmale. Deliverable: {n} USPs im Dokument.",
+            "Sichere {n} rechtliche Grundlagen (Verträge, DSGVO). Deliverable: {n} geprüfte Verträge.",
+            "Baue {n} Feedback-Loops mit Kunden aus. Deliverable: {n} aktive Loops.",
+            "Teste {n} neue Moat-Ideen als Pilot. Deliverable: {n} Pilot-Ergebnisse.",
+            "Vergleiche {n} Wettbewerbsangebote. Deliverable: {n} dokumentierte Vergleiche.",
+            "Review: {n} Moat-Elemente auf Wirksamkeit. Deliverable: {n} Wirksamkeitsbewertungen."
           ]
         },
         {
           theme: "Zielerreichung und Ausblick",
           tasks: [
-            "Erreiche {n} weitere zahlende Kunden (Ziel: 25+).",
-            "Feiere erreichte Meilensteine mit {n} kleinen Ritualen.",
-            "Dokumentiere {n} Erfolgsgeschichten.",
-            "Reflektiere {n} Learnings aus 2027.",
-            "Definiere {n} Ziele für 2028.",
-            "Plane {n} Produktverbesserungen.",
-            "Stärke {n} bestehende Partnerschaften.",
-            "Baue eine Content-Pipeline für 2028 ({n} Ideen).",
-            "Hole {n} externes Feedback ein (Mentor, Beirat).",
-            "Schreibe den Plan für Q1 2028."
+            "Erreiche {n} weitere zahlende Kunden (Ziel: 25+). Deliverable: Kundenzahl im CRM.",
+            "Feiere erreichte Meilensteine mit {n} kleinen Ritualen. Deliverable: {n} dokumentierte Feiern.",
+            "Dokumentiere {n} Erfolgsgeschichten. Deliverable: {n} Storys.",
+            "Reflektiere {n} Learnings aus 2027. Deliverable: {n} dokumentierte Learnings.",
+            "Definiere {n} Ziele für 2028. Deliverable: {n} SMART-Ziele 2028.",
+            "Plane {n} Produktverbesserungen. Deliverable: {n} priorisierte Maßnahmen.",
+            "Stärke {n} bestehende Partnerschaften. Deliverable: {n} gepflegte Kontakte mit Termin.",
+            "Baue eine Content-Pipeline für 2028. Deliverable: Redaktionsplan mit {n} Themen.",
+            "Hole {n} externes Feedback ein (Mentor, Beirat). Deliverable: {n} Feedback-Protokolle.",
+            "Schreibe den Plan für Q1 2028. Deliverable: fertiger Q1-Plan."
           ]
         }
       ])
