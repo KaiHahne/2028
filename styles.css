@@ -98,6 +98,8 @@ main { max-width: 880px; margin: 0 auto; padding: 1.5rem 1rem 3rem; display: gri
 .streak-num { font-size: 1.3rem; font-weight: 800; color: var(--accent-2); font-variant-numeric: tabular-nums; }
 .streak-label { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
 
+.action-text { font-size: 1.05rem; font-weight: 600; margin: 0.25rem 0 0.75rem; }
+
 .quote {
   margin: 1rem 0 0;
   padding: 0.75rem 1rem;

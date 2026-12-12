@@ -11,28 +11,64 @@ const DEFAULT_STATE = {
       quarter: "Q1 2027",
       title: "Nische und Zielgruppe schärfen",
       desc: "Top-3 rentabelste Fördertöpfe pro Zielgruppe identifiziert, kaOi-Markenauftritt steht.",
-      status: "todo"
+      status: "todo",
+      actions: [
+        "Liste 20 Unternehmen deiner Zielgruppe auf und recherchiere, welche Fördertöpfe sie bereits nutzen.",
+        "Identifiziere die 3 Fördertöpfe mit der höchsten Fördersumme pro Unternehmen in deiner Zielgruppe.",
+        "Formuliere deine Nischen-Definition in einem Satz: Wen bedienst du womit konkret?",
+        "Recherchiere die Antragsfristen 2027 für deine Top-3-Töpfe.",
+        "Führe ein 20-minütiges Gespräch mit einem potenziellen Kunden aus der Zielgruppe.",
+        "Prüfe, welche Töpfe deine Wettbewerber nicht bedienen – mögliche Lücke für kaOi.",
+        "Veröffentliche einen kurzen Beitrag zu einem Fördertopf deiner Nische."
+      ]
     },
     {
       id: "m-q2",
       quarter: "Q2 2027",
       title: "Moat-Experimente starten",
       desc: "Kuratierte Förderdatenbank aufgebaut, erste Partnerschaften mit Förderberatern angebahnt.",
-      status: "todo"
+      status: "todo",
+      actions: [
+        "Erweitere die kuratierte Datenbank um 5 Töpfe mit manuell geprüften Konditionen.",
+        "Kontaktiere einen Förderberater oder eine Kammer mit einem konkreten Kooperationsangebot.",
+        "Dokumentiere einen realen Antrag samt Bewilligungsentscheid als Datenpunkt.",
+        "Teste deine 24h-Erstbewertung an einem Beispielfall und stoppe die Zeit.",
+        "Definiere 3 Ausschlusskriterien, die reines KI-Scraping systematisch übersieht.",
+        "Baue eine Übersicht: rentabelster Fördertopf pro Kundensegment.",
+        "Frage 3 potenzielle Kunden nach ihrem größten Förder-Frust."
+      ]
     },
     {
       id: "m-q3",
       quarter: "Q3 2027",
       title: "Erste zahlende Kunden",
       desc: "10 Pilotkunden gewonnen, Case Studies veröffentlicht, Bewilligungsdaten gesammelt.",
-      status: "todo"
+      status: "todo",
+      actions: [
+        "Verschicke 5 personalisierte Angebote an Kontakte aus Q1/Q2.",
+        "Führe 2 Erstgespräche und notiere, welcher Topf am häufigsten nachgefragt wird.",
+        "Dokumentiere einen gewonnenen Kunden als anonymisierte Case Study.",
+        "Sammle die Bewilligungsdaten des Monats und aktualisiere die Match-Empfehlung.",
+        "Veröffentliche die erste Case Study auf deiner Webseite oder LinkedIn.",
+        "Bitte 2 Pilotkunden um eine Weiterempfehlung.",
+        "Berechne den durchschnittlichen Förderbetrag pro Kunde als Rentabilitäts-Check."
+      ]
     },
     {
       id: "m-q4",
       quarter: "Q4 2027",
       title: "Im Markt etabliert",
       desc: "25+ Kunden, wiederkehrende Umsätze, Moat nachweisbar (z. B. Exklusivzugänge). Ziel erreicht.",
-      status: "todo"
+      status: "todo",
+      actions: [
+        "Skaliere: 5 Neukunden-Kontakte pro Woche aus deinem Netzwerk.",
+        "Verhandle eine Exklusiv-Partnerschaft, z. B. mit einer Kammer oder Bank.",
+        "Veröffentliche deine Bewilligungsquoten als Vertrauensbeweis.",
+        "Analysiere, welcher Moat Wettbewerber am schwersten kopieren können.",
+        "Sichere wiederkehrende Umsätze über Wartungs- oder Abo-Modelle.",
+        "Reflektiere: Welche 3 Learnings aus 2027 definieren kaOi 2028?",
+        "Feiere den erreichten Meilenstein – und setze das nächste Ziel."
+      ]
     }
   ],
   moats: [
@@ -79,7 +115,8 @@ const DEFAULT_STATE = {
       note: ""
     }
   ],
-  checkins: []
+  checkins: [],
+  actionOffset: 0
 };
 
 const QUOTES = [
@@ -144,6 +181,21 @@ function quoteOfTheDay() {
   return QUOTES[idx];
 }
 
+function renderAction(state) {
+  const active = state.milestones.find(m => m.status !== "done");
+  const label = document.getElementById("action-milestone");
+  const text = document.getElementById("action-text");
+  if (!active) {
+    label.textContent = "Alle Meilensteine erledigt";
+    text.textContent = "Ziel 2027 erreicht – definiere jetzt das nächste Ziel.";
+    return;
+  }
+  const dayIndex = Math.floor((new Date().setHours(0, 0, 0, 0) - new Date("2026-12-12").getTime()) / 86400000);
+  const idx = ((dayIndex + (state.actionOffset || 0)) % active.actions.length + active.actions.length) % active.actions.length;
+  label.textContent = active.quarter + " · " + active.title + " (" + STATUS_LABELS[active.status] + ")";
+  text.textContent = active.actions[idx];
+}
+
 function render(state) {
   const pct = computeProgress(state);
   document.getElementById("progress-pct").textContent = pct + " %";
@@ -152,6 +204,8 @@ function render(state) {
   document.getElementById("streak-num").textContent = computeStreak(state.checkins);
   document.getElementById("checkin-total").textContent = new Set(state.checkins).size;
   document.getElementById("quote").textContent = "„" + quoteOfTheDay() + "“";
+
+  renderAction(state);
 
   const list = document.getElementById("milestone-list");
   list.innerHTML = "";
@@ -239,6 +293,12 @@ function init() {
       state.checkins.push(today);
       saveState(state);
     }
+    render(state);
+  });
+
+  document.getElementById("action-next").addEventListener("click", () => {
+    state.actionOffset = (state.actionOffset || 0) + 1;
+    saveState(state);
     render(state);
   });
 

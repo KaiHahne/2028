@@ -10,6 +10,7 @@ finden.
 - **Countdown** bis 31.12.2027 (Tage/Stunden/Minuten/Sekunden)
 - **Gesamtfortschritt** als Balken, abgeleitet aus Meilensteinen und Moat-Experimenten
 - **Tages-Check-in** mit Streak-Zähler und tageswechselndem Motivationssatz
+- **Heutige Handlungsanweisung**: pro Meilenstein eine Liste konkreter Aktionen; die App schlägt jeden Tag eine davon vor (bezogen auf den aktiven Meilenstein), manuell weiterschaltbar
 - **Meilensteine 2027** (Q1–Q4) mit Status: offen → in Arbeit → erledigt
 - **Moat-Lab**: sechs Moat-Hypothesen jenseits von Scraping (verifizierte Förderdatenbank,
   exklusive Partnerschaften, Bewilligungsdaten als Netzwerkeffekt, Nischen-Tiefenwissen,
