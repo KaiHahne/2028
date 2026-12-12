@@ -4,6 +4,17 @@ const STORAGE_KEY = "kaoi-mission-2027-v1";
 const STATUS_LABELS = { todo: "offen", doing: "in Arbeit", done: "erledigt" };
 const STATUS_ORDER = ["todo", "doing", "done"];
 
+function quarterActions(months) {
+  const out = [];
+  months.forEach((m, mi) => {
+    for (let d = 1; d <= 30; d++) {
+      const task = m.tasks[(d - 1) % m.tasks.length].replace("{n}", String(d));
+      out.push("Monat " + (mi + 1) + ", Tag " + d + " – " + m.theme + ": " + task);
+    }
+  });
+  return out;
+}
+
 const DEFAULT_STATE = {
   milestones: [
     {
@@ -12,15 +23,53 @@ const DEFAULT_STATE = {
       title: "Nische und Zielgruppe schärfen",
       desc: "Top-3 rentabelste Fördertöpfe pro Zielgruppe identifiziert, kaOi-Markenauftritt steht.",
       status: "todo",
-      actions: [
-        "Liste 20 Unternehmen deiner Zielgruppe auf und recherchiere, welche Fördertöpfe sie bereits nutzen.",
-        "Identifiziere die 3 Fördertöpfe mit der höchsten Fördersumme pro Unternehmen in deiner Zielgruppe.",
-        "Formuliere deine Nischen-Definition in einem Satz: Wen bedienst du womit konkret?",
-        "Recherchiere die Antragsfristen 2027 für deine Top-3-Töpfe.",
-        "Führe ein 20-minütiges Gespräch mit einem potenziellen Kunden aus der Zielgruppe.",
-        "Prüfe, welche Töpfe deine Wettbewerber nicht bedienen – mögliche Lücke für kaOi.",
-        "Veröffentliche einen kurzen Beitrag zu einem Fördertopf deiner Nische."
-      ]
+      actions: quarterActions([
+        {
+          theme: "Recherche",
+          tasks: [
+            "Recherchiere {n} Unternehmen deiner Zielgruppe und welche Töpfe sie bereits nutzen.",
+            "Vergleiche {n} Fördertöpfe nach Fördersumme und Antragshürde.",
+            "Notiere {n} Fallstricke (Ausschlusskriterien), die reines Scraping übersieht.",
+            "Finde {n} Wettbewerber-Angebote und deren Lücken.",
+            "Sammle {n} Stimmen aus Netzwerken zum Thema Förder-Frust.",
+            "Prüfe {n} Töpfe auf Antragsfrist 2027.",
+            "Erstelle eine Rangliste: Topf {n} nach Rentabilität für die Zielgruppe.",
+            "Recherchiere {n} neue Förderprogramme, die 2027 starten.",
+            "Bewerte {n} Töpfe mit einer Skala für Passgenauigkeit.",
+            "Dokumentiere {n} Erkenntnisse in deiner Datenbank."
+          ]
+        },
+        {
+          theme: "Struktur und Definition",
+          tasks: [
+            "Formuliere die Nischen-Definition weiter – Version {n}.",
+            "Definiere {n} klare Ausschlusskriterien für kaOi.",
+            "Erstelle eine One-Pager-Skizze für {n} Kundensegmente.",
+            "Gewichte {n} Töpfe nach Aufwand und Ertrag.",
+            "Schreibe {n} Sätze für dein Leistungsversprechen.",
+            "Baue eine Tabelle: Kundensegment × rentabelster Topf ({n} Einträge).",
+            "Teste {n} Formulierungen deiner Positionierung im Gespräch.",
+            "Erstelle {n} Kurzbeschreibungen für deine Top-Töpfe.",
+            "Prüfe {n} Begriffe auf Konformität mit Förder-Richtlinien.",
+            "Aktualisiere dein Angebot mit {n} neuen Erkenntnissen."
+          ]
+        },
+        {
+          theme: "Sichtbarkeit und Kontakt",
+          tasks: [
+            "Veröffentliche Beitrag {n} zu einem Fördertopf deiner Nische.",
+            "Führe {n} Gespräche mit potenziellen Kunden.",
+            "Verschicke {n} personalisierte Nachrichten an Zielkontakte.",
+            "Baue {n} neue Kontakte in relevanten Netzwerken auf.",
+            "Halte {n} Kurzbeiträge in Kammern oder Verbänden.",
+            "Sammle {n} Kontaktdaten potenzieller Kunden (DSGVO-konform).",
+            "Teste {n} Betreffzeilen für Cold-Outreach.",
+            "Organisiere ein kleines Online-Event zu Fördertöpfen (Thema {n}).",
+            "Bitte {n} Kontakte um Feedback zu deinem Auftritt.",
+            "Dokumentiere {n} Learnings für den Q1-Review."
+          ]
+        }
+      ])
     },
     {
       id: "m-q2",
@@ -28,15 +77,53 @@ const DEFAULT_STATE = {
       title: "Moat-Experimente starten",
       desc: "Kuratierte Förderdatenbank aufgebaut, erste Partnerschaften mit Förderberatern angebahnt.",
       status: "todo",
-      actions: [
-        "Erweitere die kuratierte Datenbank um 5 Töpfe mit manuell geprüften Konditionen.",
-        "Kontaktiere einen Förderberater oder eine Kammer mit einem konkreten Kooperationsangebot.",
-        "Dokumentiere einen realen Antrag samt Bewilligungsentscheid als Datenpunkt.",
-        "Teste deine 24h-Erstbewertung an einem Beispielfall und stoppe die Zeit.",
-        "Definiere 3 Ausschlusskriterien, die reines KI-Scraping systematisch übersieht.",
-        "Baue eine Übersicht: rentabelster Fördertopf pro Kundensegment.",
-        "Frage 3 potenzielle Kunden nach ihrem größten Förder-Frust."
-      ]
+      actions: quarterActions([
+        {
+          theme: "Kuratierte Datenbank",
+          tasks: [
+            "Erweitere die manuell geprüfte Datenbank um {n} Töpfe.",
+            "Prüfe {n} Konditionen händisch auf Aktualität.",
+            "Dokumentiere {n} Fallstricke pro Topf.",
+            "Erfasse {n} Antragsfristen mit Puffer.",
+            "Bewerte {n} Töpfe nach Prüfaufwand.",
+            "Erstelle {n} Checklisten pro Topf.",
+            "Kontrolliere {n} Einträge auf Dubletten.",
+            "Erfasse {n} Quellenangaben pro Topf.",
+            "Markiere {n} Töpfe als öffentlich bzw. nicht öffentlich.",
+            "Review: {n} Datenbank-Einträge auf Vollständigkeit prüfen."
+          ]
+        },
+        {
+          theme: "Partnerschaften",
+          tasks: [
+            "Recherchiere {n} potenzielle Partner (Förderberater, Kammern, Banken).",
+            "Kontaktiere {n} potenzielle Partner mit einem Kooperationsangebot.",
+            "Führe {n} Erstgespräche mit Partnern.",
+            "Definiere {n} Kooperationsmodelle (Provision, Exklusivität).",
+            "Teste {n} Pitch-Formulierungen für Partnerschaften.",
+            "Dokumentiere {n} Partner-Feedbacks.",
+            "Schließe {n} Absichtserklärungen (LoI) ab.",
+            "Erstelle {n} gemeinsame Dokumente (z. B. Topf-Übersichten).",
+            "Vereinbare {n} regelmäßige Austauschtermine.",
+            "Bewerte {n} Partnerschaften nach Nutzen."
+          ]
+        },
+        {
+          theme: "Service-Moat und Prozesse",
+          tasks: [
+            "Teste die 24h-Erstbewertung an {n} Beispielfällen.",
+            "Miss und optimiere {n} Durchlaufzeiten.",
+            "Erstelle {n} Standard-Antworten für häufige Fragen.",
+            "Definiere {n} Qualitätskriterien für Bewertungen.",
+            "Baue {n} Templates für Antragsunterlagen.",
+            "Dokumentiere {n} Lessons Learned pro Fall.",
+            "Erstelle eine Übersicht: rentabelster Topf pro Segment ({n} Einträge).",
+            "Teste {n} Kommunikationskanäle mit Kunden.",
+            "Hole {n} Kundenfeedbacks zur Bewertung ein.",
+            "Review: {n} Verbesserungen für Q3 festhalten."
+          ]
+        }
+      ])
     },
     {
       id: "m-q3",
@@ -44,15 +131,53 @@ const DEFAULT_STATE = {
       title: "Erste zahlende Kunden",
       desc: "10 Pilotkunden gewonnen, Case Studies veröffentlicht, Bewilligungsdaten gesammelt.",
       status: "todo",
-      actions: [
-        "Verschicke 5 personalisierte Angebote an Kontakte aus Q1/Q2.",
-        "Führe 2 Erstgespräche und notiere, welcher Topf am häufigsten nachgefragt wird.",
-        "Dokumentiere einen gewonnenen Kunden als anonymisierte Case Study.",
-        "Sammle die Bewilligungsdaten des Monats und aktualisiere die Match-Empfehlung.",
-        "Veröffentliche die erste Case Study auf deiner Webseite oder LinkedIn.",
-        "Bitte 2 Pilotkunden um eine Weiterempfehlung.",
-        "Berechne den durchschnittlichen Förderbetrag pro Kunde als Rentabilitäts-Check."
-      ]
+      actions: quarterActions([
+        {
+          theme: "Angebot und Outreach",
+          tasks: [
+            "Verschicke {n} personalisierte Angebote.",
+            "Führe {n} Erstgespräche.",
+            "Optimiere {n} Angebots-Vorlagen.",
+            "Recherchiere {n} neue Leads.",
+            "Teste {n} Kanäle für die Kundengewinnung.",
+            "Dokumentiere {n} Einwände und deine Antworten darauf.",
+            "Erstelle {n} Case-Study-Skizzen.",
+            "Frage {n} Interessenten nach ihrem dringendsten Förderbedarf.",
+            "Verfeinere {n} Preismodelle.",
+            "Sende {n} Follow-ups nach."
+          ]
+        },
+        {
+          theme: "Abschluss und Bewilligung",
+          tasks: [
+            "Schließe {n} neue Kundenverträge ab.",
+            "Begleite {n} Anträge bis zur Bewilligung.",
+            "Dokumentiere {n} Bewilligungsdaten.",
+            "Frage {n} Kunden nach Weiterempfehlungen.",
+            "Erstelle {n} anonymisierte Case Studies.",
+            "Analysiere {n} Ablehnungsgründe.",
+            "Optimiere {n} Antragstexte basierend auf Feedback.",
+            "Baue {n} Workflows für wiederkehrende Anträge.",
+            "Halte {n} Status-Calls mit Kunden.",
+            "Berechne {n} Kennzahlen (Erfolgsquote, durchschnittlicher Förderbetrag)."
+          ]
+        },
+        {
+          theme: "Sichtbarkeit und Skalierung",
+          tasks: [
+            "Veröffentliche {n} Case Studies.",
+            "Gewinne {n} Empfehlungen durch Bestandskunden.",
+            "Erhöhe deine Reichweite um {n} relevante Kontakte.",
+            "Veranstalte {n} Beiträge oder Webinare zu Förderthemen.",
+            "Sammle {n} Bewertungen und Testimonials.",
+            "Teste {n} neue Preis- oder Abo-Modelle.",
+            "Analysiere {n} Kunden nach Segment und Topf.",
+            "Dokumentiere {n} Best Practices.",
+            "Plane {n} nächste Ausbauschritte.",
+            "Review: {n} Learnings für Q4."
+          ]
+        }
+      ])
     },
     {
       id: "m-q4",
@@ -60,15 +185,53 @@ const DEFAULT_STATE = {
       title: "Im Markt etabliert",
       desc: "25+ Kunden, wiederkehrende Umsätze, Moat nachweisbar (z. B. Exklusivzugänge). Ziel erreicht.",
       status: "todo",
-      actions: [
-        "Skaliere: 5 Neukunden-Kontakte pro Woche aus deinem Netzwerk.",
-        "Verhandle eine Exklusiv-Partnerschaft, z. B. mit einer Kammer oder Bank.",
-        "Veröffentliche deine Bewilligungsquoten als Vertrauensbeweis.",
-        "Analysiere, welcher Moat Wettbewerber am schwersten kopieren können.",
-        "Sichere wiederkehrende Umsätze über Wartungs- oder Abo-Modelle.",
-        "Reflektiere: Welche 3 Learnings aus 2027 definieren kaOi 2028?",
-        "Feiere den erreichten Meilenstein – und setze das nächste Ziel."
-      ]
+      actions: quarterActions([
+        {
+          theme: "Skalierung",
+          tasks: [
+            "Gewinne {n} Neukunden über dein Netzwerk.",
+            "Baue {n} wiederkehrende Umsatzströme auf.",
+            "Verhandle {n} Rahmenverträge mit Partnern.",
+            "Skaliere {n} Prozesse (Templates, Checklisten).",
+            "Prüfe {n} Unterstützungsbedarf (z. B. Einstellung).",
+            "Analysiere {n} Kundensegmente nach Rentabilität.",
+            "Optimiere {n} Marketing-Maßnahmen.",
+            "Dokumentiere {n} Standardabläufe.",
+            "Setze {n} Ziele für 2028.",
+            "Review: {n} KPIs des Jahres."
+          ]
+        },
+        {
+          theme: "Moat-Nachweis",
+          tasks: [
+            "Verhandle {n} Exklusiv-Partnerschaften.",
+            "Veröffentliche {n} Bewilligungsquoten als Vertrauensbeweis.",
+            "Analysiere {n} Moats nach Kopierbarkeit durch Wettbewerber.",
+            "Erweitere {n} proprietäre Datenquellen.",
+            "Dokumentiere {n} Alleinstellungsmerkmale.",
+            "Sichere {n} rechtliche Grundlagen (Verträge, DSGVO).",
+            "Baue {n} Feedback-Loops mit Kunden aus.",
+            "Teste {n} neue Moat-Ideen als Pilot.",
+            "Vergleiche {n} Wettbewerbsangebote.",
+            "Review: {n} Moat-Elemente auf Wirksamkeit."
+          ]
+        },
+        {
+          theme: "Zielerreichung und Ausblick",
+          tasks: [
+            "Erreiche {n} weitere zahlende Kunden (Ziel: 25+).",
+            "Feiere erreichte Meilensteine mit {n} kleinen Ritualen.",
+            "Dokumentiere {n} Erfolgsgeschichten.",
+            "Reflektiere {n} Learnings aus 2027.",
+            "Definiere {n} Ziele für 2028.",
+            "Plane {n} Produktverbesserungen.",
+            "Stärke {n} bestehende Partnerschaften.",
+            "Baue eine Content-Pipeline für 2028 ({n} Ideen).",
+            "Hole {n} externes Feedback ein (Mentor, Beirat).",
+            "Schreibe den Plan für Q1 2028."
+          ]
+        }
+      ])
     }
   ],
   moats: [
@@ -191,8 +354,9 @@ function renderAction(state) {
     return;
   }
   const dayIndex = Math.floor((new Date().setHours(0, 0, 0, 0) - new Date("2026-12-12").getTime()) / 86400000);
-  const idx = ((dayIndex + (state.actionOffset || 0)) % active.actions.length + active.actions.length) % active.actions.length;
-  label.textContent = active.quarter + " · " + active.title + " (" + STATUS_LABELS[active.status] + ")";
+  const total = active.actions.length;
+  const idx = (((dayIndex + (state.actionOffset || 0)) % total) + total) % total;
+  label.textContent = active.quarter + " · " + active.title + " (" + STATUS_LABELS[active.status] + ") – Aktion " + (idx + 1) + " von " + total;
   text.textContent = active.actions[idx];
 }
 
