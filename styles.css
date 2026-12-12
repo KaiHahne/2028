@@ -99,6 +99,13 @@ main { max-width: 880px; margin: 0 auto; padding: 1.5rem 1rem 3rem; display: gri
 .streak-label { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
 
 .action-text { font-size: 1.05rem; font-weight: 600; margin: 0.25rem 0 0.75rem; }
+.action-bar { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
+.action-input {
+  flex: 1; min-width: 220px;
+  background: var(--bg); color: var(--text);
+  border: 1px solid var(--border); border-radius: 8px;
+  padding: 0.5rem 0.7rem; font-size: 0.9rem; font-family: inherit;
+}
 
 .quote {
   margin: 1rem 0 0;

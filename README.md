@@ -10,7 +10,8 @@ finden.
 - **Countdown** bis 31.12.2027 (Tage/Stunden/Minuten/Sekunden)
 - **Gesamtfortschritt** als Balken, abgeleitet aus Meilensteinen und Moat-Experimenten
 - **Tages-Check-in** mit Streak-Zähler und tageswechselndem Motivationssatz
-- **Heutige Handlungsanweisung**: täglich eine konkrete Aktion für den aktiven Meilenstein; pro Meilenstein (Quartal) sind 3 Monate × 30 Tage = 90 Aktionen hinterlegt; jede Aktion fordert ein konkretes, messbares Deliverable nach dem SMART-Prinzip („Deliverable: …“ mit Zahl/Artefakt), mit Anzeige „Aktion X von 90“, manuell weiterschaltbar
+- **Heutige Handlungsanweisung**: täglich eine konkrete Aktion für den aktiven Meilenstein; pro Meilenstein (Quartal) sind 3 Monate × 30 Tage = 90 Aktionen hinterlegt; jede Aktion fordert ein konkretes, messbares Deliverable nach dem SMART-Prinzip („Deliverable: …“ mit Zahl/Artefakt) und ist bewusst **nur menschlich erledigbar** (keine agentisch per KI-Scraping lösbaren Rechercheaufgaben), mit Anzeige „Aktion X von 90“, manuell weiterschaltbar
+- **Iteratives Verbessern der Empfehlungen:** Aktionen bewerten („Passt“), als „agentisch erledigbar“ markieren (werden aus der täglichen Rotation entfernt) oder eine eigene Version der Aktion eintragen – Feedback wird lokal gespeichert
 - **Meilensteine 2027** (Q1–Q4) mit Status: offen → in Arbeit → erledigt
 - **Moat-Lab**: sechs Moat-Hypothesen jenseits von Scraping (verifizierte Förderdatenbank,
   exklusive Partnerschaften, Bewilligungsdaten als Netzwerkeffekt, Nischen-Tiefenwissen,

@@ -54,10 +54,19 @@
 
     <section class="card">
       <h2>Heutige Handlungsanweisung</h2>
-      <p class="hint">Pro Meilenstein ein Quartal: 3 Monate × 30 Tage = 90 tägliche Aktionen für den aktiven Meilenstein. Jede Aktion fordert ein konkretes, messbares Deliverable (SMART).</p>
+      <p class="hint">Pro Meilenstein ein Quartal: 3 Monate × 30 Tage = 90 tägliche Aktionen für den aktiven Meilenstein. Jede Aktion fordert ein konkretes, messbares Deliverable (SMART) und ist nur menschlich erledigbar – reines KI-Agent-Scraping zählt nicht.</p>
+      <p class="hint">Empfehlungen iterativ verbessern: Aktion bewerten, als „agentisch erledigbar“ markieren (fliegt aus der Rotation) oder eigene Version eintragen.</p>
       <p class="hint" id="action-milestone"></p>
       <p class="action-text" id="action-text"></p>
-      <button id="action-next" class="btn">Nächste Aktion</button>
+      <div class="action-bar">
+        <button id="action-next" class="btn">Nächste Aktion</button>
+        <button id="action-up" class="btn">Passt</button>
+        <button id="action-flag" class="btn">Agentisch erledigbar</button>
+      </div>
+      <div class="action-bar">
+        <input type="text" id="action-custom" class="action-input" placeholder="Eigene Version der heutigen Aktion …">
+        <button id="action-save" class="btn primary">Eigene Version speichern</button>
+      </div>
     </section>
 
     <section class="card">

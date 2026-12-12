@@ -25,48 +25,48 @@ const DEFAULT_STATE = {
       status: "todo",
       actions: quarterActions([
         {
-          theme: "Recherche",
+          theme: "Menschliche Erkundung",
           tasks: [
-            "Recherchiere {n} Unternehmen deiner Zielgruppe und welche Töpfe sie bereits nutzen. Deliverable: {n} Einträge (Name + genutzter Topf) in der Datenbank.",
-            "Vergleiche {n} Fördertöpfe nach Fördersumme und Antragshürde. Deliverable: Tabelle mit {n} Töpfen inkl. Fördersumme und Hürde.",
-            "Notiere {n} Fallstricke (Ausschlusskriterien), die reines Scraping übersieht. Deliverable: {n} dokumentierte Fallstricke pro relevantem Topf.",
-            "Finde {n} Wettbewerber-Angebote und deren Lücken. Deliverable: {n} analysierte Angebote mit je 1 erkannter Lücke.",
-            "Sammle {n} Stimmen aus Netzwerken zum Thema Förder-Frust. Deliverable: {n} dokumentierte Zitate oder Notizen.",
-            "Prüfe {n} Töpfe auf Antragsfrist 2027. Deliverable: {n} Töpfe mit eingetragener Frist.",
-            "Erstelle eine Rangliste der Töpfe nach Rentabilität für die Zielgruppe. Deliverable: Rangliste mit {n} Töpfen und Punktbewertung.",
-            "Recherchiere {n} neue Förderprogramme, die 2027 starten. Deliverable: {n} Programm-Steckbriefe.",
-            "Bewerte {n} Töpfe mit einer Skala (1–5) für Passgenauigkeit. Deliverable: {n} Bewertungen pro Topf.",
-            "Dokumentiere {n} Erkenntnisse in deiner Datenbank. Deliverable: {n} neue oder verfeinerte Datenbank-Einträge."
+            "Rufe {n} Unternehmen der Zielgruppe an und erfrage deren Fördererfahrung. Deliverable: {n} Gesprächsnotizen (Name, Topf, Bedarf).",
+            "Frage {n} Kontakte aus deinem Netzwerk persönlich nach Förder-Erfahrungen. Deliverable: {n} Notizen mit Namen und Zitat.",
+            "Besuche {n} Unternehmen vor Ort zu einem kurzen Kennenlernen. Deliverable: {n} Besuchsnotizen mit Kontaktdaten.",
+            "Führe {n} Telefonate mit Förderberatern. Deliverable: {n} Protokolle mit Kernaussagen.",
+            "Bitte {n} Bekannte um eine persönliche Empfehlung an Entscheider. Deliverable: {n} Introductions.",
+            "Nimm an {n} Netzwerk-Events teil und sprich aktiv Personen an. Deliverable: {n} gewonnene Kontakte.",
+            "Frage {n} potenzielle Kunden im persönlichen Gespräch nach ihrem größten Förder-Frust. Deliverable: {n} dokumentierte Pain Points.",
+            "Rufe {n} Kammern oder Verbände an und erfrage internes Wissen zu Töpfen. Deliverable: {n} Gesprächsnotizen.",
+            "Hole dir {n} ehrliches Feedback zu deinem Auftritt von Menschen aus der Zielgruppe. Deliverable: {n} Feedback-Protokolle.",
+            "Dokumentiere {n} Erkenntnisse aus persönlichen Gesprächen (nicht öffentlich recherchierbar). Deliverable: {n} Einträge in deiner Datenbank."
           ]
         },
         {
-          theme: "Struktur und Definition",
+          theme: "Definition mit menschlichem Urteil",
           tasks: [
-            "Formuliere die Nischen-Definition weiter – Version {n}. Deliverable: 1 aktualisierter Definitionssatz (max. 25 Wörter).",
-            "Definiere {n} klare Ausschlusskriterien für kaOi. Deliverable: Liste mit {n} Kriterien.",
-            "Erstelle eine One-Pager-Skizze für {n} Kundensegmente. Deliverable: {n} Skizzen.",
-            "Gewichte {n} Töpfe nach Aufwand und Ertrag. Deliverable: Gewichtung (1–5) für {n} Töpfe.",
-            "Schreibe {n} Sätze für dein Leistungsversprechen. Deliverable: {n} Formulierungen im Dokument.",
-            "Baue eine Tabelle Kundensegment × rentabelster Topf. Deliverable: Tabelle mit {n} Zeilen.",
-            "Teste {n} Formulierungen deiner Positionierung im Gespräch. Deliverable: {n} Gesprächsnotizen mit Feedback.",
-            "Erstelle {n} Kurzbeschreibungen für deine Top-Töpfe. Deliverable: {n} Texte à max. 80 Wörter.",
-            "Prüfe {n} Begriffe auf Konformität mit Förder-Richtlinien. Deliverable: {n} geprüfte Begriffe mit Quellenangabe.",
-            "Aktualisiere dein Angebot mit {n} neuen Erkenntnissen. Deliverable: {n} Änderungen im Angebotsdokument."
+            "Diskutiere deine Nischen-Definition – Version {n} – mit einem Mentor oder einer Mentorin. Deliverable: 1 Feedback-Gespräch mit {n} Verbesserungsvorschlägen.",
+            "Teste {n} Formulierungen deiner Positionierung in echten Gesprächen. Deliverable: {n} Gesprächsnotizen mit Reaktion.",
+            "Lass dir {n} Ausschlusskriterien von einem erfahrenen Berater gegenlesen. Deliverable: {n} kommentierte Kriterien.",
+            "Führe {n} Kundengespräche zur Validierung deiner Segment-Hypothese. Deliverable: {n} validierte oder invalidierte Annahmen.",
+            "Teste {n} Sätze deines Leistungsversprechens live im Gespräch. Deliverable: {n} Sätze mit Resonanz-Bewertung.",
+            "Erstelle mit {n} Pilotkunden gemeinsam eine Segment-Topf-Zuordnung. Deliverable: Tabelle mit {n} bestätigten Zeilen.",
+            "Bitte {n} Kontakte um Weiterleitung deines One-Pagers. Deliverable: {n} Weiterleitungen.",
+            "Verhandle {n} Konditionen für eine Test-Kooperation mündlich. Deliverable: {n} mündliche Zusagen mit Protokoll.",
+            "Lass {n} Angebotsformulierungen von echten Kunden bewerten. Deliverable: {n} Kundenbewertungen (1–5).",
+            "Dokumentiere {n} Entscheidungen mit persönlicher Begründung. Deliverable: {n} dokumentierte Entscheidungen."
           ]
         },
         {
-          theme: "Sichtbarkeit und Kontakt",
+          theme: "Sichtbarkeit durch persönlichen Kontakt",
           tasks: [
-            "Veröffentliche Beitrag {n} zu einem Fördertopf deiner Nische. Deliverable: 1 Live-Link zum Beitrag.",
-            "Führe {n} Gespräche mit potenziellen Kunden. Deliverable: {n} Gesprächsprotokolle.",
-            "Verschicke {n} personalisierte Nachrichten an Zielkontakte. Deliverable: {n} versendete Nachrichten samt Antworten.",
-            "Baue {n} neue Kontakte in relevanten Netzwerken auf. Deliverable: {n} neue Kontakte in der Kontaktliste.",
-            "Halte {n} Kurzbeiträge in Kammern oder Verbänden. Deliverable: {n} gehaltene Beiträge mit Nachweis.",
-            "Sammle {n} Kontaktdaten potenzieller Kunden (DSGVO-konform). Deliverable: {n} Einträge im CRM.",
-            "Teste {n} Betreffzeilen für Cold-Outreach. Deliverable: {n} getestete Varianten mit Öffnungsrate.",
-            "Organisiere ein kleines Online-Event zu Fördertöpfen (Thema {n}). Deliverable: 1 Event mit {n} Anmeldungen.",
-            "Bitte {n} Kontakte um Feedback zu deinem Auftritt. Deliverable: {n} eingeholte Feedbacks.",
-            "Dokumentiere {n} Learnings für den Q1-Review. Deliverable: {n} Einträge im Review-Dokument."
+            "Veröffentliche Beitrag {n} zu einem Fördertopf unter deinem Namen. Deliverable: 1 Live-Link zum Beitrag.",
+            "Führe {n} persönliche Gespräche mit potenziellen Kunden. Deliverable: {n} Gesprächsprotokolle.",
+            "Verschicke {n} personalisierte Nachrichten und führe die daraus entstehenden Gespräche. Deliverable: {n} Gespräche aus Outreach.",
+            "Baue {n} neue Kontakte durch persönliche Gespräche auf. Deliverable: {n} neue Kontakte in der Kontaktliste.",
+            "Halte {n} Kurzbeiträge persönlich vor Publikum. Deliverable: {n} gehaltene Beiträge mit Nachweis.",
+            "Frage {n} Interessenten persönlich nach Kontakten (DSGVO-konform, mit Einverständnis). Deliverable: {n} genehmigte Kontakte.",
+            "Teste {n} Ansprachen persönlich im direkten Gespräch. Deliverable: {n} Varianten mit dokumentierter Reaktion.",
+            "Organisiere {n} persönliche Treffen oder Events. Deliverable: 1 Event mit {n} Anmeldungen.",
+            "Bitte {n} Menschen um ehrliches Feedback zu dir. Deliverable: {n} eingeholte Feedbacks.",
+            "Dokumentiere {n} persönliche Learnings für den Q1-Review. Deliverable: {n} Einträge im Review-Dokument."
           ]
         }
       ])
@@ -79,48 +79,48 @@ const DEFAULT_STATE = {
       status: "todo",
       actions: quarterActions([
         {
-          theme: "Kuratierte Datenbank",
+          theme: "Menschlich verifizierte Datenbank",
           tasks: [
-            "Erweitere die manuell geprüfte Datenbank um {n} Töpfe. Deliverable: {n} neue geprüfte Einträge.",
-            "Prüfe {n} Konditionen händisch auf Aktualität. Deliverable: {n} aktualisierte Konditionen mit Prüfdatum.",
-            "Dokumentiere {n} Fallstricke pro Topf. Deliverable: {n} Fallstricke in der Datenbank.",
-            "Erfasse {n} Antragsfristen mit internem Puffer. Deliverable: {n} Fristen inkl. Puffer.",
-            "Bewerte {n} Töpfe nach Prüfaufwand. Deliverable: Aufwandsschätzung in Minuten für {n} Töpfe.",
-            "Erstelle {n} Checklisten pro Topf. Deliverable: {n} Checklisten.",
-            "Kontrolliere {n} Einträge auf Dubletten. Deliverable: {n} bereinigte Einträge.",
-            "Erfasse {n} Quellenangaben pro Topf. Deliverable: {n} Quellenlinks.",
-            "Markiere {n} Töpfe als öffentlich bzw. nicht öffentlich. Deliverable: {n} entsprechend markierte Einträge.",
-            "Review: {n} Datenbank-Einträge auf Vollständigkeit prüfen. Deliverable: {n} geprüfte Einträge mit Checkdatum."
+            "Rufe {n} Bewilligungsstellen an und lass dir Konditionen mündlich bestätigen. Deliverable: {n} bestätigte Konditionen mit Datum und Ansprechpartner.",
+            "Kläre {n} Unklarheiten telefonisch mit Sachbearbeitern. Deliverable: {n} geklärte Punkte mit Namen.",
+            "Dokumentiere {n} Fallstricke aus echten Beratungsgesprächen mit Kunden. Deliverable: {n} Fallstricke mit Kundenzustimmung.",
+            "Frage {n} erfahrene Antragsteller nach versteckten Fristen-Fallen. Deliverable: {n} Insider-Tipps.",
+            "Bewerte {n} Töpfe nach persönlichem Eindruck aus Gesprächen. Deliverable: {n} Bewertungen (1–5) mit Begründung.",
+            "Lass {n} Checklisten von einem Kollegen oder einer Kollegin gegenprüfen. Deliverable: {n} gegengeprüfte Checklisten.",
+            "Verifiziere {n} Einträge durch Rückfrage beim Antragsteller. Deliverable: {n} verifizierte Einträge.",
+            "Dokumentiere {n} Quellen als persönliche Kontakte (Name, Stelle). Deliverable: {n} Ansprechpartner.",
+            "Markiere {n} Töpfe nach Infos aus Gesprächen als öffentlich bzw. nicht öffentlich. Deliverable: {n} markierte Einträge.",
+            "Review: {n} Einträge mit einem menschlichen Sparringspartner. Deliverable: {n} freigegebene Einträge."
           ]
         },
         {
-          theme: "Partnerschaften",
+          theme: "Partnerschaften durch persönliche Verhandlung",
           tasks: [
-            "Recherchiere {n} potenzielle Partner (Förderberater, Kammern, Banken). Deliverable: {n} Partner-Profile.",
-            "Kontaktiere {n} potenzielle Partner mit einem Kooperationsangebot. Deliverable: {n} versendete Angebote.",
-            "Führe {n} Erstgespräche mit Partnern. Deliverable: {n} Gesprächsprotokolle.",
-            "Definiere {n} Kooperationsmodelle (Provision, Exklusivität). Deliverable: {n} Modellbeschreibungen.",
-            "Teste {n} Pitch-Formulierungen für Partnerschaften. Deliverable: {n} Varianten mit Resonanz.",
-            "Dokumentiere {n} Partner-Feedbacks. Deliverable: {n} Feedback-Einträge.",
-            "Schließe {n} Absichtserklärungen (LoI) ab. Deliverable: {n} unterschriebene LoI.",
-            "Erstelle {n} gemeinsame Dokumente (z. B. Topf-Übersichten). Deliverable: {n} Dokumente im gemeinsamen Ablageort.",
-            "Vereinbare {n} regelmäßige Austauschtermine. Deliverable: {n} Termine im Kalender.",
-            "Bewerte {n} Partnerschaften nach Nutzen. Deliverable: Nutzenbewertung für {n} Partner."
+            "Sprich {n} potenzielle Partner persönlich an. Deliverable: {n} Partner-Gespräche.",
+            "Verschicke {n} personalisierte Kooperationsangebote und bespreche sie telefonisch. Deliverable: {n} besprochene Angebote.",
+            "Führe {n} Verhandlungsgespräche mit Partnern. Deliverable: {n} Verhandlungsprotokolle.",
+            "Verhandle {n} Kooperationsmodelle mündlich aus. Deliverable: {n} mündliche Vereinbarungen.",
+            "Teste {n} Pitches in echten Gesprächen. Deliverable: {n} Varianten mit Resonanz.",
+            "Hole {n} schriftliches Feedback von Partnern ein. Deliverable: {n} Feedbacks.",
+            "Schließe {n} Absichtserklärungen durch persönliche Unterschrift ab. Deliverable: {n} unterschriebene LoI.",
+            "Erarbeite {n} gemeinsame Dokumente in persönlichen Abstimmungsgesprächen. Deliverable: {n} abgestimmte Dokumente.",
+            "Vereinbare {n} persönliche Austauschtermine. Deliverable: {n} Termine im Kalender.",
+            "Bewerte {n} Partnerschaften im persönlichen Gespräch. Deliverable: {n} Nutzenbewertungen."
           ]
         },
         {
-          theme: "Service-Moat und Prozesse",
+          theme: "Service-Moat durch persönliche Leistung",
           tasks: [
-            "Teste die 24h-Erstbewertung an {n} Beispielfällen. Deliverable: {n} gemessene Durchlaufzeiten.",
-            "Miss und optimiere {n} Durchlaufzeiten. Deliverable: {n} optimierte Zeiten unter 24h.",
-            "Erstelle {n} Standard-Antworten für häufige Fragen. Deliverable: {n} Textbausteine.",
-            "Definiere {n} Qualitätskriterien für Bewertungen. Deliverable: {n} Kriterien im Qualitätsdokument.",
-            "Baue {n} Templates für Antragsunterlagen. Deliverable: {n} Templates.",
-            "Dokumentiere {n} Lessons Learned pro Fall. Deliverable: {n} Einträge im Lessons-Dokument.",
-            "Erstelle eine Übersicht rentabelster Topf pro Segment. Deliverable: Tabelle mit {n} Segmenten.",
-            "Teste {n} Kommunikationskanäle mit Kunden. Deliverable: {n} Kanal-Tests mit Ergebnis.",
-            "Hole {n} Kundenfeedbacks zur Bewertung ein. Deliverable: {n} Feedbacks (Note 1–5).",
-            "Review: {n} Verbesserungen für Q3 festhalten. Deliverable: {n} priorisierte Maßnahmen."
+            "Erbringe {n} persönliche 24h-Erstbewertungen (du selbst, nicht automatisiert). Deliverable: {n} Bewertungen mit Zeitstempel unter 24h.",
+            "Miss {n} eigene Bearbeitungszeiten und optimiere sie persönlich. Deliverable: {n} Zeiten unter 24h.",
+            "Nutze {n} persönliche Textbausteine in echten Kundengesprächen. Deliverable: {n} genutzte Bausteine mit Kundennamen.",
+            "Besprich {n} Qualitätskriterien direkt mit Kunden. Deliverable: {n} kundenseitig bestätigte Kriterien.",
+            "Lass {n} Antrags-Templates von Kunden persönlich testen. Deliverable: {n} dokumentierte Kundentests.",
+            "Führe {n} Debriefings mit Kunden nach Antragstellung. Deliverable: {n} Lessons Learned.",
+            "Erstelle die Segment-Übersicht aus {n} persönlichen Kundengesprächen. Deliverable: Tabelle mit {n} Segmenten.",
+            "Teste {n} Kommunikationskanäle persönlich mit Kunden. Deliverable: {n} Kanal-Tests mit Ergebnis.",
+            "Hole {n} persönliche Kundenfeedbacks zur Bewertung ein. Deliverable: {n} Feedbacks (Note 1–5).",
+            "Review: {n} Verbesserungen für Q3 persönlich mit Kunden oder Sparringspartner. Deliverable: {n} priorisierte Maßnahmen."
           ]
         }
       ])
@@ -133,48 +133,48 @@ const DEFAULT_STATE = {
       status: "todo",
       actions: quarterActions([
         {
-          theme: "Angebot und Outreach",
+          theme: "Persönlicher Vertrieb",
           tasks: [
-            "Verschicke {n} personalisierte Angebote. Deliverable: {n} Angebote mit Versanddatum.",
-            "Führe {n} Erstgespräche. Deliverable: {n} Protokolle mit vereinbartem nächsten Schritt.",
-            "Optimiere {n} Angebots-Vorlagen. Deliverable: {n} überarbeitete Versionen.",
-            "Recherchiere {n} neue Leads. Deliverable: {n} qualifizierte Leads im CRM.",
-            "Teste {n} Kanäle für die Kundengewinnung. Deliverable: {n} Kanäle mit Conversion-Rate.",
-            "Dokumentiere {n} Einwände und deine Antworten darauf. Deliverable: {n} FAQ-Einträge.",
-            "Erstelle {n} Case-Study-Skizzen. Deliverable: {n} Skizzen.",
-            "Frage {n} Interessenten nach ihrem dringendsten Förderbedarf. Deliverable: {n} Bedarfsnotizen.",
-            "Verfeinere {n} Preismodelle. Deliverable: {n} Kalkulationen.",
-            "Sende {n} Follow-ups nach. Deliverable: {n} Follow-ups mit Antwortquote."
+            "Verschicke {n} personalisierte Angebote und besprich sie am Telefon. Deliverable: {n} telefonierte Angebote.",
+            "Führe {n} Erstgespräche persönlich oder per Video. Deliverable: {n} Protokolle mit vereinbartem nächsten Schritt.",
+            "Optimiere {n} Angebotsvorlagen nach Kundenfeedback aus echten Gesprächen. Deliverable: {n} überarbeitete Versionen.",
+            "Gewinne {n} neue Leads durch persönliche Empfehlungen. Deliverable: {n} empfohlene Leads im CRM.",
+            "Teste {n} Akquise-Kanäle anhand persönlicher Gespräche. Deliverable: {n} Kanäle mit Conversion-Rate.",
+            "Sammle {n} Einwände in Kundengesprächen und entwickle Antworten gemeinsam. Deliverable: {n} FAQ-Einträge.",
+            "Entwickle {n} Case-Study-Skizzen aus persönlichen Kundengesprächen. Deliverable: {n} Skizzen.",
+            "Frage {n} Interessenten im Gespräch nach ihrem dringendsten Förderbedarf. Deliverable: {n} Bedarfsnotizen.",
+            "Verhandle {n} Preise persönlich. Deliverable: {n} Verhandlungsergebnisse.",
+            "Führe {n} Follow-up-Gespräche persönlich. Deliverable: {n} Follow-ups mit Antwortquote."
           ]
         },
         {
-          theme: "Abschluss und Bewilligung",
+          theme: "Persönlicher Abschluss und Betreuung",
           tasks: [
-            "Schließe {n} neue Kundenverträge ab. Deliverable: {n} unterschriebene Verträge.",
-            "Begleite {n} Anträge bis zur Bewilligung. Deliverable: {n} abgeschlossene Antragsprozesse.",
-            "Dokumentiere {n} Bewilligungsdaten. Deliverable: {n} Einträge in der Statistik.",
-            "Frage {n} Kunden nach Weiterempfehlungen. Deliverable: {n} gewonnene Empfehlungen oder Introductions.",
-            "Erstelle {n} anonymisierte Case Studies. Deliverable: {n} freigegebene Case Studies.",
-            "Analysiere {n} Ablehnungsgründe. Deliverable: {n} kategorisierte Gründe.",
-            "Optimiere {n} Antragstexte basierend auf Feedback. Deliverable: {n} überarbeitete Textbausteine.",
-            "Baue {n} Workflows für wiederkehrende Anträge. Deliverable: {n} dokumentierte Workflows.",
+            "Schließe {n} Verträge durch persönliche Unterschrift ab. Deliverable: {n} unterschriebene Verträge.",
+            "Begleite {n} Anträge persönlich bis zur Bewilligung (Nachfassen, Unterlagen klären). Deliverable: {n} abgeschlossene Antragsprozesse.",
+            "Dokumentiere {n} Bewilligungsdaten aus persönlichen Rückmeldungen. Deliverable: {n} Einträge in der Statistik.",
+            "Bitte {n} Kunden persönlich um Weiterempfehlung. Deliverable: {n} gewonnene Empfehlungen.",
+            "Erstelle mit {n} Kunden gemeinsam anonymisierte Case Studies. Deliverable: {n} freigegebene Case Studies.",
+            "Analysiere {n} Ablehnungen im persönlichen Gespräch mit Sachbearbeitern. Deliverable: {n} kategorisierte Gründe.",
+            "Optimiere {n} Antragstexte aufgrund von Antragsgesprächen. Deliverable: {n} überarbeitete Textbausteine.",
+            "Schule {n} Personen persönlich auf deine Antrags-Workflows. Deliverable: {n} geschulte Personen.",
             "Halte {n} Status-Calls mit Kunden. Deliverable: {n} Calls mit Protokoll.",
-            "Berechne {n} Kennzahlen (Erfolgsquote, durchschnittlicher Förderbetrag). Deliverable: {n} Kennzahlen im Dashboard."
+            "Präsentiere {n} Kennzahlen persönlich im Monatsgespräch. Deliverable: {n} gehaltene Präsentationen."
           ]
         },
         {
-          theme: "Sichtbarkeit und Skalierung",
+          theme: "Persönliche Sichtbarkeit",
           tasks: [
-            "Veröffentliche {n} Case Studies. Deliverable: {n} Live-Links.",
-            "Gewinne {n} Empfehlungen durch Bestandskunden. Deliverable: {n} gewonnene Empfehlungen.",
-            "Erhöhe deine Reichweite um {n} relevante Kontakte. Deliverable: {n} neue Follower oder Kontakte.",
-            "Veranstalte {n} Beiträge oder Webinare zu Förderthemen. Deliverable: {n} Events mit Teilnehmerzahl.",
-            "Sammle {n} Bewertungen und Testimonials. Deliverable: {n} Testimonials.",
-            "Teste {n} neue Preis- oder Abo-Modelle. Deliverable: {n} Modelltests mit Ergebnis.",
-            "Analysiere {n} Kunden nach Segment und Topf. Deliverable: {n} Segmente in der Auswertung.",
-            "Dokumentiere {n} Best Practices. Deliverable: {n} dokumentierte Practices.",
-            "Plane {n} nächste Ausbauschritte. Deliverable: {n} Maßnahmen mit Verantwortlichem.",
-            "Review: {n} Learnings für Q4. Deliverable: {n} Einträge im Review-Dokument."
+            "Veröffentliche {n} Case Studies mit echter Kundengeschichte (mit Einverständnis). Deliverable: {n} Live-Links.",
+            "Gewinne {n} Empfehlungen durch persönliche Gespräche. Deliverable: {n} gewonnene Empfehlungen.",
+            "Knüpfe {n} neue Kontakte auf Events persönlich. Deliverable: {n} neue Kontakte.",
+            "Halte {n} Vorträge oder Webinare persönlich. Deliverable: {n} Events mit Teilnehmerzahl.",
+            "Sammle {n} persönliche Video- oder Text-Testimonials. Deliverable: {n} Testimonials.",
+            "Verhandle {n} Abo-Modelle persönlich mit Pilotkunden. Deliverable: {n} Pilotvereinbarungen.",
+            "Analysiere {n} Kundensegmente in persönlichen Reviews. Deliverable: {n} Segmente in der Auswertung.",
+            "Dokumentiere {n} Best Practices aus echten Projekten. Deliverable: {n} dokumentierte Practices.",
+            "Plane {n} Ausbauschritte mit persönlichem Verantwortlichen. Deliverable: {n} Maßnahmen mit Namen.",
+            "Review: {n} Learnings für Q4 persönlich mit Sparringspartner. Deliverable: {n} Einträge im Review-Dokument."
           ]
         }
       ])
@@ -187,48 +187,48 @@ const DEFAULT_STATE = {
       status: "todo",
       actions: quarterActions([
         {
-          theme: "Skalierung",
+          theme: "Persönliche Skalierung",
           tasks: [
-            "Gewinne {n} Neukunden über dein Netzwerk. Deliverable: {n} neue Verträge.",
-            "Baue {n} wiederkehrende Umsatzströme auf. Deliverable: {n} aktive Abo- oder Wartungsverträge.",
-            "Verhandle {n} Rahmenverträge mit Partnern. Deliverable: {n} dokumentierte Konditionen.",
-            "Skaliere {n} Prozesse (Templates, Checklisten). Deliverable: {n} dokumentierte Abläufe.",
-            "Prüfe {n} Unterstützungsbedarf (z. B. Einstellung). Deliverable: {n} Entscheidungen mit Begründung.",
-            "Analysiere {n} Kundensegmente nach Rentabilität. Deliverable: {n} Segment-Rentabilitäten.",
-            "Optimiere {n} Marketing-Maßnahmen. Deliverable: {n} Maßnahmen mit ROI.",
-            "Dokumentiere {n} Standardabläufe. Deliverable: {n} SOPs.",
-            "Setze {n} Ziele für 2028. Deliverable: {n} formulierte SMART-Ziele.",
-            "Review: {n} KPIs des Jahres. Deliverable: {n} KPIs mit Zielerreichungsgrad in %."
+            "Gewinne {n} Neukunden durch persönliche Vertragsverhandlungen. Deliverable: {n} neue Verträge.",
+            "Baue {n} wiederkehrende Verträge persönlich auf. Deliverable: {n} aktive Abo- oder Wartungsverträge.",
+            "Verhandle {n} Rahmenverträge persönlich. Deliverable: {n} dokumentierte Konditionen.",
+            "Schule {n} Personen persönlich auf deine Prozesse. Deliverable: {n} geschulte Personen.",
+            "Prüfe {n} Personalbedarf in persönlichen Gesprächen. Deliverable: {n} Entscheidungen mit Begründung.",
+            "Analysiere {n} Kundensegmente in persönlichen Kundeninterviews. Deliverable: {n} Segment-Rentabilitäten.",
+            "Optimiere {n} Marketing-Maßnahmen aufgrund persönlicher Kundenfeedbacks. Deliverable: {n} Maßnahmen mit ROI.",
+            "Dokumentiere {n} Abläufe und lass sie von Menschen testen. Deliverable: {n} getestete SOPs.",
+            "Setze {n} Ziele für 2028 in einem persönlichen Planungsgespräch. Deliverable: {n} formulierte SMART-Ziele.",
+            "Review: {n} KPIs im persönlichen Gespräch mit Mentor. Deliverable: {n} Zielerreichungsgrade in %."
           ]
         },
         {
-          theme: "Moat-Nachweis",
+          theme: "Moat-Nachweis durch menschliche Beziehungen",
           tasks: [
-            "Verhandle {n} Exklusiv-Partnerschaften. Deliverable: {n} Exklusivvereinbarungen.",
-            "Veröffentliche {n} Bewilligungsquoten als Vertrauensbeweis. Deliverable: {n} veröffentlichte Kennzahlen.",
-            "Analysiere {n} Moats nach Kopierbarkeit durch Wettbewerber. Deliverable: {n} Bewertungen (1–5).",
-            "Erweitere {n} proprietäre Datenquellen. Deliverable: {n} neue Datenquellen.",
-            "Dokumentiere {n} Alleinstellungsmerkmale. Deliverable: {n} USPs im Dokument.",
-            "Sichere {n} rechtliche Grundlagen (Verträge, DSGVO). Deliverable: {n} geprüfte Verträge.",
-            "Baue {n} Feedback-Loops mit Kunden aus. Deliverable: {n} aktive Loops.",
-            "Teste {n} neue Moat-Ideen als Pilot. Deliverable: {n} Pilot-Ergebnisse.",
-            "Vergleiche {n} Wettbewerbsangebote. Deliverable: {n} dokumentierte Vergleiche.",
-            "Review: {n} Moat-Elemente auf Wirksamkeit. Deliverable: {n} Wirksamkeitsbewertungen."
+            "Verhandle {n} Exklusiv-Partnerschaften persönlich. Deliverable: {n} Exklusivvereinbarungen.",
+            "Veröffentliche {n} Quoten auf Basis persönlich geführter Projekte. Deliverable: {n} veröffentlichte Kennzahlen.",
+            "Bewerte {n} Moats nach Gesprächen mit Wettbewerbern oder Kunden. Deliverable: {n} Bewertungen (1–5).",
+            "Sichere {n} proprietäre Quellen durch persönliche Kontakte. Deliverable: {n} benannte Quellen.",
+            "Dokumentiere {n} Alleinstellungsmerkmale aus persönlichen Kundengesprächen. Deliverable: {n} USPs im Dokument.",
+            "Lass {n} Verträge rechtlich von einem Menschen prüfen. Deliverable: {n} geprüfte Verträge.",
+            "Baue {n} Feedback-Loops durch persönliche Gespräche auf. Deliverable: {n} aktive Loops.",
+            "Teste {n} neue Moat-Ideen im persönlichen Pilot mit Kunden. Deliverable: {n} Pilot-Ergebnisse.",
+            "Erstelle {n} Vergleiche auf Basis persönlicher Wettbewerbsgespräche. Deliverable: {n} dokumentierte Vergleiche.",
+            "Review: {n} Moat-Elemente mit externem Sparringspartner persönlich. Deliverable: {n} Wirksamkeitsbewertungen."
           ]
         },
         {
-          theme: "Zielerreichung und Ausblick",
+          theme: "Persönliche Zielerreichung",
           tasks: [
-            "Erreiche {n} weitere zahlende Kunden (Ziel: 25+). Deliverable: Kundenzahl im CRM.",
-            "Feiere erreichte Meilensteine mit {n} kleinen Ritualen. Deliverable: {n} dokumentierte Feiern.",
-            "Dokumentiere {n} Erfolgsgeschichten. Deliverable: {n} Storys.",
-            "Reflektiere {n} Learnings aus 2027. Deliverable: {n} dokumentierte Learnings.",
-            "Definiere {n} Ziele für 2028. Deliverable: {n} SMART-Ziele 2028.",
-            "Plane {n} Produktverbesserungen. Deliverable: {n} priorisierte Maßnahmen.",
-            "Stärke {n} bestehende Partnerschaften. Deliverable: {n} gepflegte Kontakte mit Termin.",
-            "Baue eine Content-Pipeline für 2028. Deliverable: Redaktionsplan mit {n} Themen.",
-            "Hole {n} externes Feedback ein (Mentor, Beirat). Deliverable: {n} Feedback-Protokolle.",
-            "Schreibe den Plan für Q1 2028. Deliverable: fertiger Q1-Plan."
+            "Gewinne {n} weitere Kunden durch persönliche Abschlüsse. Deliverable: Kundenzahl im CRM.",
+            "Feiere {n} erreichte Meilensteine persönlich mit deinem Netzwerk. Deliverable: {n} dokumentierte Feiern.",
+            "Dokumentiere {n} Erfolgsgeschichten aus persönlichen Kundengesprächen. Deliverable: {n} Storys.",
+            "Reflektiere {n} Learnings in einem persönlichen Retrospektive-Gespräch. Deliverable: {n} dokumentierte Learnings.",
+            "Definiere {n} Ziele für 2028 persönlich mit Mentor. Deliverable: {n} SMART-Ziele 2028.",
+            "Plane {n} Produktverbesserungen in einem persönlichen Workshop. Deliverable: {n} priorisierte Maßnahmen.",
+            "Stärke {n} Partnerschaften durch persönliche Treffen. Deliverable: {n} Termine mit Partnern.",
+            "Baue die Content-Pipeline in einem persönlichen Redaktionsmeeting. Deliverable: Redaktionsplan mit {n} Themen.",
+            "Hole {n} externes Feedback persönlich ein. Deliverable: {n} Feedback-Protokolle.",
+            "Schreibe den Q1-2028-Plan und lasse ihn persönlich reviewen. Deliverable: freigegebener Plan."
           ]
         }
       ])
@@ -279,7 +279,8 @@ const DEFAULT_STATE = {
     }
   ],
   checkins: [],
-  actionOffset: 0
+  actionOffset: 0,
+  actionFeedback: {}
 };
 
 const QUOTES = [
@@ -344,20 +345,43 @@ function quoteOfTheDay() {
   return QUOTES[idx];
 }
 
-function renderAction(state) {
+function fbKey(milestoneId, actionIndex) {
+  return milestoneId + ":" + actionIndex;
+}
+
+function currentAction(state) {
   const active = state.milestones.find(m => m.status !== "done");
+  if (!active) return null;
+  const dayIndex = Math.floor((new Date().setHours(0, 0, 0, 0) - new Date("2026-12-12").getTime()) / 86400000);
+  const total = active.actions.length;
+  const pool = [];
+  for (let i = 0; i < total; i++) {
+    const fb = state.actionFeedback[fbKey(active.id, i)];
+    if (!fb || !fb.flagged) pool.push(i);
+  }
+  const usable = pool.length ? pool : Array.from({ length: total }, (_, i) => i);
+  const pos = (((dayIndex + (state.actionOffset || 0)) % usable.length) + usable.length) % usable.length;
+  const index = usable[pos];
+  return { milestone: active, index, total, fb: state.actionFeedback[fbKey(active.id, index)] || {}, flaggedCount: total - pool.length };
+}
+
+function renderAction(state) {
   const label = document.getElementById("action-milestone");
   const text = document.getElementById("action-text");
-  if (!active) {
+  const cur = currentAction(state);
+  if (!cur) {
     label.textContent = "Alle Meilensteine erledigt";
     text.textContent = "Ziel 2027 erreicht – definiere jetzt das nächste Ziel.";
     return;
   }
-  const dayIndex = Math.floor((new Date().setHours(0, 0, 0, 0) - new Date("2026-12-12").getTime()) / 86400000);
-  const total = active.actions.length;
-  const idx = (((dayIndex + (state.actionOffset || 0)) % total) + total) % total;
-  label.textContent = active.quarter + " · " + active.title + " (" + STATUS_LABELS[active.status] + ") – Aktion " + (idx + 1) + " von " + total;
-  text.textContent = active.actions[idx];
+  const m = cur.milestone;
+  label.textContent = m.quarter + " · " + m.title + " (" + STATUS_LABELS[m.status] + ") – Aktion " + (cur.index + 1) + " von " + cur.total + (cur.flaggedCount ? " · " + cur.flaggedCount + " als agentisch erledigbar markiert" : "");
+  let t = cur.fb.custom || m.actions[cur.index];
+  if (cur.fb.custom) t += " (deine Version)";
+  if (cur.fb.flagged) t += " ⚠ als agentisch erledigbar markiert";
+  text.textContent = t;
+  const input = document.getElementById("action-custom");
+  if (input && document.activeElement !== input) input.value = cur.fb.custom || "";
 }
 
 function render(state) {
@@ -462,6 +486,36 @@ function init() {
 
   document.getElementById("action-next").addEventListener("click", () => {
     state.actionOffset = (state.actionOffset || 0) + 1;
+    saveState(state);
+    render(state);
+  });
+
+  document.getElementById("action-up").addEventListener("click", () => {
+    const cur = currentAction(state);
+    if (!cur) return;
+    const key = fbKey(cur.milestone.id, cur.index);
+    state.actionFeedback[key] = { ...(state.actionFeedback[key] || {}), liked: true };
+    saveState(state);
+    render(state);
+  });
+
+  document.getElementById("action-flag").addEventListener("click", () => {
+    const cur = currentAction(state);
+    if (!cur) return;
+    const key = fbKey(cur.milestone.id, cur.index);
+    const fb = { ...(state.actionFeedback[key] || {}) };
+    fb.flagged = !fb.flagged;
+    state.actionFeedback[key] = fb;
+    saveState(state);
+    render(state);
+  });
+
+  document.getElementById("action-save").addEventListener("click", () => {
+    const cur = currentAction(state);
+    if (!cur) return;
+    const key = fbKey(cur.milestone.id, cur.index);
+    const val = document.getElementById("action-custom").value.trim();
+    state.actionFeedback[key] = { ...(state.actionFeedback[key] || {}), custom: val || undefined };
     saveState(state);
     render(state);
   });
