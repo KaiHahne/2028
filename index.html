@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>kaOi · Mission 2027</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">kaOi</span>
+      <span class="brand-sub">Mission 2027</span>
+    </div>
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div class="cd-cell"><span id="cd-days">–</span><label>Tage</label></div>
+      <div class="cd-cell"><span id="cd-hours">–</span><label>Std</label></div>
+      <div class="cd-cell"><span id="cd-mins">–</span><label>Min</label></div>
+      <div class="cd-cell"><span id="cd-secs">–</span><label>Sek</label></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="card vision">
+      <h1>Ziel 2027</h1>
+      <p class="vision-text">
+        kaOi im Markt der Fördergeldakquise etablieren – mit einem Moat, der über
+        KI-agentisches Scraping hinausgeht: den rentabelsten Fördertopf für jede Zielgruppe finden.
+      </p>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span>Gesamtfortschritt</span>
+          <span id="progress-pct">0 %</span>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Tages-Check-in</h2>
+      <div class="checkin-row">
+        <button id="checkin-btn" class="btn primary">Heute ein Schritt Richtung 2027</button>
+        <div class="streak-box">
+          <span class="streak-num" id="streak-num">0</span>
+          <span class="streak-label">Tage Streak</span>
+        </div>
+        <div class="streak-box">
+          <span class="streak-num" id="checkin-total">0</span>
+          <span class="streak-label">Check-ins gesamt</span>
+        </div>
+      </div>
+      <blockquote class="quote" id="quote"></blockquote>
+    </section>
+
+    <section class="card">
+      <h2>Meilensteine 2027</h2>
+      <p class="hint">Tippe auf den Status, um ihn zu wechseln: offen → in Arbeit → erledigt</p>
+      <ul class="milestone-list" id="milestone-list"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Moat-Lab · jenseits von KI-Scraping</h2>
+      <p class="hint">Deine Verteidigungslinien gegen reines Scraping – jede als Experiment mit Status und Notiz.</p>
+      <div class="moat-grid" id="moat-grid"></div>
+    </section>
+
+    <footer class="footer">
+      <p>Alle Daten bleiben lokal in deinem Browser (localStorage). <button id="reset-btn" class="btn ghost">Fortschritt zurücksetzen</button></p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
