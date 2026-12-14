@@ -6,9 +6,9 @@ const STORAGE_KEY = "kaoi-sprint-2027-v2";
 const PHASES = [
   {
     until: 6,
-    title: "Phase 1 · Fundament: Forschungszulage-Nische + technische Basis (forschungszulage.de)",
+    title: "Phase 1 · Fundament: Forschungszulage-Nische + technische Basis (forschungszulage.app + kaOi.de)",
     focus: [
-      "Domain forschungszulage.de (Strato) anbinden: DNS/CNAME bei Strato auf kaihahne.github.io richten. Deliverable: Domain lädt die App mit SSL.",
+      "Domain forschungszulage.app (Strato) anbinden: DNS/CNAME bei Strato auf kaihahne.github.io richten. Deliverable: https://forschungszulage.app lädt die App mit SSL.",
       "BSFZ-Prozess persönlich kennenlernen: Antragsweg, Fristen, Nachweispflichten. Deliverable: dokumentierter Prozess-Überblick.",
       "10 FuE-Unternehmen persönlich kennenlernen. Deliverable: 10 Gesprächsprotokolle.",
       "Ersten Forschungszulage-Antrag (BSFZ) persönlich begleiten. Deliverable: 1 Antrag mit Bescheid.",
@@ -55,11 +55,12 @@ const PHASES = [
 ];
 
 const DEFAULT_TODOS = [
-  { id: "todo-1", text: "Domain forschungszulage.de (gehostet bei Strato) anbinden: DNS/CNAME bei Strato auf kaihahne.github.io richten + SSL aktivieren. Deliverable: https://forschungszulage.de lädt die App.", done: false },
-  { id: "todo-2", text: "In den GitHub-Repo-Settings unter Pages die Custom Domain ‚forschungszulage.de‘ eintragen (legt CNAME an). Deliverable: Pages-Eintrag aktiv.", done: false },
-  { id: "todo-3", text: "Impressum- und Datenschutz-Seite für forschungszulage.de ergänzen. Deliverable: beide Seiten live.", done: false },
-  { id: "todo-4", text: "BSFZ-Antragsprozess (Forschungszulage) dokumentieren. Deliverable: internes Prozessdokument.", done: false },
-  { id: "todo-5", text: "Ersten Pilotkunden für Forschungszulage gewinnen. Deliverable: 1 unterschriebener Vertrag.", done: false }
+  { id: "todo-1", text: "Domain forschungszulage.app (gehostet bei Strato) anbinden: DNS/CNAME bei Strato auf kaihahne.github.io richten + SSL aktivieren. Deliverable: https://forschungszulage.app lädt die App.", done: false },
+  { id: "todo-2", text: "In den GitHub-Repo-Settings unter Pages die Custom Domain ‚forschungszulage.app‘ eintragen (legt CNAME an). Deliverable: Pages-Eintrag aktiv.", done: false },
+  { id: "todo-3", text: "kaOi.de (Agentur-Auftritt) um Produkt-Link auf forschungszulage.app ergänzen, damit beide Domains zusammenspielen. Deliverable: Live-Link von kaOi.de auf die App.", done: false },
+  { id: "todo-4", text: "Impressum- und Datenschutz-Seiten für forschungszulage.app und kaOi.de prüfen/ergänzen. Deliverable: beide Seiten live und konform.", done: false },
+  { id: "todo-5", text: "BSFZ-Antragsprozess (Forschungszulage) dokumentieren. Deliverable: internes Prozessdokument.", done: false },
+  { id: "todo-6", text: "Ersten Pilotkunden für Forschungszulage gewinnen. Deliverable: 1 unterschriebener Vertrag.", done: false }
 ];
 
 function loadState() {
