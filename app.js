@@ -6,47 +6,47 @@ const STORAGE_KEY = "kaoi-sprint-2027-v2";
 const PHASES = [
   {
     until: 6,
-    title: "Phase 1 · Fundament: Nische, Topf-Match, erster Auftritt",
+    title: "Phase 1 · Fundament: Forschungszulage-Nische + technische Basis (forschungszulage.de)",
     focus: [
-      "Nische definieren und 10 Zielkunden persönlich kennenlernen. Deliverable: 10 dokumentierte Gespräche.",
-      "Top-3 rentabelste Töpfe für die Nische mündlich bei Bewilligungsstellen verifizieren. Deliverable: 3 bestätigte Topf-Steckbriefe.",
-      "Ersten Förderantrag persönlich begleiten bis zur Bewilligung. Deliverable: 1 abgeschlossener Antrag mit Entscheidung.",
-      "One-Pager und 24h-Erstbewertung als Angebot in echten Gesprächen testen. Deliverable: 5 dokumentierte Testgespräche.",
-      "Erste Case Study aus einem echten Projekt erstellen. Deliverable: 1 freigegebene Case Study.",
-      "5 persönliche Gespräche mit potenziellen Kunden führen. Deliverable: 5 Protokolle mit nächstem Schritt."
+      "Domain forschungszulage.de (Strato) anbinden: DNS/CNAME bei Strato auf kaihahne.github.io richten. Deliverable: Domain lädt die App mit SSL.",
+      "BSFZ-Prozess persönlich kennenlernen: Antragsweg, Fristen, Nachweispflichten. Deliverable: dokumentierter Prozess-Überblick.",
+      "10 FuE-Unternehmen persönlich kennenlernen. Deliverable: 10 Gesprächsprotokolle.",
+      "Ersten Forschungszulage-Antrag (BSFZ) persönlich begleiten. Deliverable: 1 Antrag mit Bescheid.",
+      "Fördersumme pro FuE-Projekt kalkulieren (Zulage auf Bemessungsgrundlage). Deliverable: 1 Kalkulationsbeispiel.",
+      "One-Pager „Forschungszulage“ in echten Gesprächen testen. Deliverable: 5 dokumentierte Testgespräche."
     ]
   },
   {
     until: 13,
-    title: "Phase 2 · Moat aufbauen: verifizierte Datenbank, Partnerschaften, 24h-Service",
+    title: "Phase 2 · Moat aufbauen: verifizierte BSFZ-Kriterien, Steuerberater-Partnerschaften, 24h-Service",
     focus: [
-      "Verifizierte Datenbank um 10 Töpfe erweitern (mündlich bestätigt). Deliverable: 10 bestätigte Einträge.",
-      "Erste Partnerschaft mit Kammer, Bank oder Förderberater persönlich verhandeln. Deliverable: 1 unterschriebene Vereinbarung oder LoI.",
-      "Bewilligungsdaten aus 5 echten Anträgen dokumentieren. Deliverable: 5 Statistik-Einträge.",
-      "24h-Garantie in 3 Beispielfällen nachweisen. Deliverable: 3 Zeitstempel unter 24h.",
-      "Nischen-Tiefenwissen in 3 Vorträgen persönlich teilen. Deliverable: 3 gehaltene Vorträge.",
-      "Exklusivzugang zu einem nicht öffentlich ausgeschriebenen Topf sichern. Deliverable: 1 Exklusivvereinbarung."
+      "Verifizierte BSFZ-Kriterien-Datenbank aufbauen (mündlich geklärt). Deliverable: 10 verifizierte Kriterien.",
+      "Partnerschaft mit Steuerberater oder BW-Ministerium persönlich verhandeln. Deliverable: 1 Vereinbarung oder LoI.",
+      "Bewilligungsdaten aus 5 echten BSFZ-Anträgen dokumentieren. Deliverable: 5 Statistik-Einträge.",
+      "24h-Erstbewertung für FuE-Projekte nachweisen. Deliverable: 3 Zeitstempel unter 24h.",
+      "Nischenwissen Forschungszulage in 3 Vorträgen persönlich teilen. Deliverable: 3 gehaltene Vorträge.",
+      "Exklusivzugang zu nicht öffentlich kommunizierten Programmhinweisen sichern. Deliverable: 1 Exklusivvereinbarung."
     ]
   },
   {
     until: 20,
-    title: "Phase 3 · Go-to-Positionierung: Kunden, Case Studies, Sichtbarkeit",
+    title: "Phase 3 · Go-to-Positionierung für Forschungszulage: Kunden, Case Studies, Sichtbarkeit in der FuE-Szene",
     focus: [
-      "10 zahlende Kunden gewinnen. Deliverable: 10 unterschriebene Verträge.",
-      "Bewilligungsquote öffentlich als Vertrauensbeweis veröffentlichen. Deliverable: 1 Live-Veröffentlichung.",
+      "10 zahlende FuE-Kunden gewinnen. Deliverable: 10 unterschriebene Verträge.",
+      "Bewilligungsquote bei der Forschungszulage veröffentlichen. Deliverable: 1 Live-Veröffentlichung.",
       "5 Weiterempfehlungen persönlich einholen. Deliverable: 5 dokumentierte Empfehlungen.",
-      "Wöchentliche Sichtbarkeit aufbauen. Deliverable: 1 Beitrag pro Woche mit Link.",
-      "Standard-Antragsprozess dokumentieren und mindestens 1 Person schulen. Deliverable: 1 SOP + 1 geschulte Person.",
-      "Erste Rahmenverträge mit Partnern persönlich abschließen. Deliverable: 1 Rahmenvertrag."
+      "Wöchentliche Sichtbarkeit in FuE-Kanälen aufbauen. Deliverable: 1 Beitrag pro Woche mit Link.",
+      "Standard-BSFZ-Antragsprozess dokumentieren und schulen. Deliverable: 1 SOP + 1 geschulte Person.",
+      "Rahmenverträge mit Partnern persönlich abschließen. Deliverable: 1 Rahmenvertrag."
     ]
   },
   {
     until: 28,
     title: "Phase 4 · Etablieren und skalieren bis 31.12.2027",
     focus: [
-      "25+ aktive Kunden halten. Deliverable: Kundenzahl im CRM.",
+      "25+ aktive FuE-Kunden halten. Deliverable: Kundenzahl im CRM.",
       "Wiederkehrende Umsätze über Abos oder Wartungsverträge sichern. Deliverable: aktive Abo-Liste.",
-      "Go-to-Status in der Nische nachweisen (Top-3-Sichtbarkeit). Deliverable: dokumentierte Rankings/Erwähnungen.",
+      "Go-to-Status für Forschungszulage nachweisen (Top-3-Sichtbarkeit in der FuE-Szene). Deliverable: dokumentierte Rankings/Erwähnungen.",
       "Moat gegen Kopieren prüfen (Exklusivität, Daten, Beziehungen). Deliverable: Moat-Review mit Sparringspartner.",
       "Team und Prozesse skalieren. Deliverable: dokumentierte Skalierungsentscheidungen.",
       "Ziel 2027 erreicht – Review und Ausblick 2028. Deliverable: freigegebenes Review-Dokument."
@@ -54,14 +54,25 @@ const PHASES = [
   }
 ];
 
+const DEFAULT_TODOS = [
+  { id: "todo-1", text: "Domain forschungszulage.de (gehostet bei Strato) anbinden: DNS/CNAME bei Strato auf kaihahne.github.io richten + SSL aktivieren. Deliverable: https://forschungszulage.de lädt die App.", done: false },
+  { id: "todo-2", text: "In den GitHub-Repo-Settings unter Pages die Custom Domain ‚forschungszulage.de‘ eintragen (legt CNAME an). Deliverable: Pages-Eintrag aktiv.", done: false },
+  { id: "todo-3", text: "Impressum- und Datenschutz-Seite für forschungszulage.de ergänzen. Deliverable: beide Seiten live.", done: false },
+  { id: "todo-4", text: "BSFZ-Antragsprozess (Forschungszulage) dokumentieren. Deliverable: internes Prozessdokument.", done: false },
+  { id: "todo-5", text: "Ersten Pilotkunden für Forschungszulage gewinnen. Deliverable: 1 unterschriebener Vertrag.", done: false }
+];
+
 function loadState() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return { log: [] };
+    if (!raw) return { log: [], todos: structuredClone(DEFAULT_TODOS) };
     const parsed = JSON.parse(raw);
-    return { log: Array.isArray(parsed.log) ? parsed.log : [] };
+    return {
+      log: Array.isArray(parsed.log) ? parsed.log : [],
+      todos: Array.isArray(parsed.todos) ? parsed.todos : structuredClone(DEFAULT_TODOS)
+    };
   } catch {
-    return { log: [] };
+    return { log: [], todos: structuredClone(DEFAULT_TODOS) };
   }
 }
 
@@ -186,6 +197,29 @@ function render(state) {
       (e.blocker ? "<br><strong>Blocker:</strong> " + e.blocker : "") +
       (e.next ? "<br><strong>Nächster Schritt:</strong> " + e.next : "") + "</div>";
     list.appendChild(li);
+  });
+
+  const todoList = document.getElementById("todo-list");
+  todoList.innerHTML = "";
+  state.todos.forEach(t => {
+    const li = document.createElement("li");
+    li.className = "milestone" + (t.done ? " done-item" : "");
+    const cb = document.createElement("input");
+    cb.type = "checkbox";
+    cb.checked = t.done;
+    cb.addEventListener("change", () => {
+      t.done = cb.checked;
+      saveState(state);
+      render(state);
+    });
+    const body = document.createElement("div");
+    body.className = "body";
+    const title = document.createElement("div");
+    title.className = "title";
+    title.textContent = t.text;
+    body.appendChild(title);
+    li.append(cb, body);
+    todoList.appendChild(li);
   });
 
   const road = document.getElementById("roadmap-list");

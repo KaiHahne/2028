@@ -1,7 +1,9 @@
 # kaOi · Sprint-Methodik 2027
 
 Agile, agentisch kollaborierende App für das Ziel: **kaOi bis Ende 2027 als
-Go-to-Service positionieren, um Fördergelder zu beantragen.**
+Go-to-Service positionieren, um Forschungszulage (BSFZ) zu beantragen** – inkl.
+To-do-Backlog, dessen erstes To-do die Anbindung der Domain `forschungszulage.de`
+(gehostet bei Strato) an diese App ist.
 
 ## Konzept
 
