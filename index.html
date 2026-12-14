@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>kaOi · Sprint 2027</title>
+  <link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">kaOi</span>
+      <span class="brand-sub">Sprint-Methodik 2027</span>
+    </div>
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div class="cd-cell"><span id="cd-days">–</span><label>Tage</label></div>
+      <div class="cd-cell"><span id="cd-hours">–</span><label>Std</label></div>
+      <div class="cd-cell"><span id="cd-mins">–</span><label>Min</label></div>
+      <div class="cd-cell"><span id="cd-secs">–</span><label>Sek</label></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="card vision">
+      <h1>Ziel 2027</h1>
+      <p class="vision-text">
+        kaOi bis Ende 2027 als Go-to-Service positionieren, um Forschungszulage zu beantragen –
+        agil in 2-Wochen-Sprints, im Zusammenspiel von Agent (KI) und dir (Mensch).
+        Domains: forschungszulage.app (App, gehostet bei IONOS) ergänzt den Agentur-Auftritt kaOi.de.
+        Erstes To-do: forschungszulage.app an diese App anbinden – inkl. Agenten-Manual.
+      </p>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span>Gesamtfortschritt (Sprints)</span>
+          <span id="progress-pct">0 %</span>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Aktueller Sprint</h2>
+      <p class="sprint-line" id="sprint-line"></p>
+      <p class="hint" id="sprint-phase"></p>
+      <p class="action-text" id="sprint-focus"></p>
+      <div class="checkin-row">
+        <div class="streak-box">
+          <span class="streak-num" id="streak-num">0</span>
+          <span class="streak-label">Tage mit Log</span>
+        </div>
+        <div class="streak-box">
+          <span class="streak-num" id="log-total">0</span>
+          <span class="streak-label">Log-Einträge gesamt</span>
+        </div>
+        <div class="streak-box">
+          <span class="streak-num" id="sprint-days-left">–</span>
+          <span class="streak-label">Tage im Sprint</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>To-do-Liste (Backlog)</h2>
+      <p class="hint">Erstes To-do: Anbindung der Domain forschungszulage.app (IONOS) inkl. Agenten-Manual – ergänzt den Agentur-Auftritt kaOi.de.</p>
+      <ul class="milestone-list" id="todo-list"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Fragebogen-Log · Agent auf Stand halten</h2>
+      <p class="hint">Jeder Eintrag beantwortet dem Agenten: Was hast du als Mensch beigetragen? Kurz ausfüllen, dann „Beitrag loggen“.</p>
+      <div class="form-grid">
+        <label>Was hast du heute als Mensch beigetragen?<textarea id="q-beitrag" rows="2" placeholder="z. B. 2 Kundengespräche geführt, 1 Antrag nachgefasst …"></textarea></label>
+        <label>Welches messbare Deliverable ist entstanden?<input type="text" id="q-deliverable" placeholder="z. B. 2 Gesprächsprotokolle, 1 unterschriebener Vertrag …"></label>
+        <label>An welchem Fördertopf / Kunden hast du gearbeitet?<input type="text" id="q-topf" placeholder="z. B. BSFZ-Forschungszulage, Kunde X …"></label>
+        <label>Was blockiert dich gerade?<input type="text" id="q-blocker" placeholder="leer lassen, wenn nichts blockiert"></label>
+        <label>Was ist dein nächster konkreter Schritt?<input type="text" id="q-next" placeholder="z. B. morgen 10:00 Anruf bei Bewilligungsstelle …"></label>
+      </div>
+      <button id="log-btn" class="btn primary">Beitrag loggen</button>
+      <ul class="log-list" id="log-list"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Agent-Stand (KI)</h2>
+      <div class="agent-grid" id="agent-grid"></div>
+      <blockquote class="quote" id="agent-suggestion"></blockquote>
+    </section>
+
+    <section class="card">
+      <h2>Sprint-Roadmap</h2>
+      <ul class="milestone-list" id="roadmap-list"></ul>
+    </section>
+
+    <footer class="footer">
+      <p>Alle Daten bleiben lokal in deinem Browser (localStorage). <button id="reset-btn" class="btn ghost">Zurücksetzen</button></p>
+    </footer>
+  </main>
+
+  <script src="app.js?v=9"></script>
+</body>
+</html>
