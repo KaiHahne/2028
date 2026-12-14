@@ -172,6 +172,11 @@ main { max-width: 880px; margin: 0 auto; padding: 1.5rem 1rem 3rem; display: gri
 .agent-key { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
 .agent-val { font-size: 0.9rem; font-weight: 600; margin-top: 0.15rem; }
 
+.manual { margin-top: 0.5rem; font-size: 0.85rem; }
+.manual summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+.manual ol { margin: 0.4rem 0 0; padding-left: 1.2rem; color: var(--text); }
+.manual li { margin-bottom: 0.3rem; }
+
 @media (max-width: 560px) {
   .topbar { justify-content: center; }
   .cd-cell { min-width: 56px; }

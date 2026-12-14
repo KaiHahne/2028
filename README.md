@@ -3,8 +3,8 @@
 Agile, agentisch kollaborierende App für das Ziel: **kaOi bis Ende 2027 als
 Go-to-Service positionieren, um Forschungszulage (BSFZ) zu beantragen** – inkl.
 To-do-Backlog, dessen erstes To-do die Anbindung der Domain `forschungszulage.app`
-(gehostet bei Strato) an diese App ist; `forschungszulage.app` ergänzt den
-Agentur-Auftritt `kaOi.de`.
+(gehostet bei IONOS) an diese App ist – inklusive Schritt-für-Schritt-Manual des
+Agenten direkt in der App; `forschungszulage.app` ergänzt den Agentur-Auftritt `kaOi.de`.
 
 ## Konzept
 
