@@ -240,42 +240,144 @@ const DEFAULT_STATE = {
       title: "Manuell verifizierte Förderdatenbank",
       desc: "Konditionen, Fristen und Fallstricke von Menschen geprüft – Scraping liefert nur Rohdaten.",
       status: "todo",
-      note: ""
+      note: "",
+      actions: quarterActions([
+        {
+          theme: "Menschlich verifizierte Datenbank",
+          tasks: [
+            "Rufe {n} Bewilligungsstellen an und bestätige Konditionen mündlich. Deliverable: {n} bestätigte Konditionen mit Ansprechpartner.",
+            "Kläre {n} Richtlinien-Unklarheiten telefonisch mit Sachbearbeitern. Deliverable: {n} geklärte Punkte mit Namen.",
+            "Dokumentiere {n} Fallstricke aus echten Kundengesprächen. Deliverable: {n} Fallstricke mit Kundenzustimmung.",
+            "Verifiziere {n} Datenbank-Einträge durch Rückfrage beim Antragsteller. Deliverable: {n} verifizierte Einträge.",
+            "Lass {n} Checklisten von einem Kollegen oder einer Kollegin gegenprüfen. Deliverable: {n} gegengeprüfte Listen.",
+            "Dokumentiere {n} persönliche Ansprechpartner pro Topf. Deliverable: {n} Kontakte (Name, Stelle).",
+            "Markiere {n} Töpfe nach Gesprächen als öffentlich bzw. nicht öffentlich. Deliverable: {n} markierte Einträge.",
+            "Frage {n} erfahrene Antragsteller nach versteckten Fristen-Fallen. Deliverable: {n} Insider-Tipps.",
+            "Bewerte {n} Töpfe nach persönlichem Eindruck (1–5). Deliverable: {n} Bewertungen mit Begründung.",
+            "Review: {n} Einträge mit einem menschlichen Sparringspartner. Deliverable: {n} freigegebene Einträge."
+          ]
+        }
+      ])
     },
     {
       id: "moat-2",
       title: "Exklusive Partnerschaften",
       desc: "Förderberater, Kammern, Banken: Zugang zu Töpfen und Konditionen, die nicht öffentlich ausgeschrieben sind.",
       status: "todo",
-      note: ""
+      note: "",
+      actions: quarterActions([
+        {
+          theme: "Partnerschaften persönlich verhandeln",
+          tasks: [
+            "Sprich {n} potenzielle Partner persönlich an. Deliverable: {n} Partner-Gespräche.",
+            "Verhandle {n} Kooperationsangebote mündlich. Deliverable: {n} Verhandlungsprotokolle.",
+            "Schließe {n} Absichtserklärungen durch persönliche Unterschrift ab. Deliverable: {n} unterschriebene LoI.",
+            "Vereinbare {n} persönliche Austauschtermine. Deliverable: {n} Kalendereinträge.",
+            "Erarbeite {n} gemeinsame Dokumente in Abstimmungsgesprächen. Deliverable: {n} abgestimmte Dokumente.",
+            "Hole {n} schriftliches Feedback von Partnern ein. Deliverable: {n} Feedbacks.",
+            "Verhandle {n} Exklusivitätsklauseln persönlich. Deliverable: {n} vereinbarte Klauseln.",
+            "Bewerte {n} Partnerschaften im persönlichen Gespräch. Deliverable: {n} Nutzenbewertungen.",
+            "Teste {n} Pitches in echten Gesprächen. Deliverable: {n} Varianten mit Resonanz.",
+            "Dokumentiere {n} mündliche Zusagen mit Zeitstempel. Deliverable: {n} dokumentierte Zusagen."
+          ]
+        }
+      ])
     },
     {
       id: "moat-3",
       title: "Bewilligungsdaten als Netzwerkeffekt",
       desc: "Jeder echte Antrag macht die Match-Empfehlung für den rentabelsten Topf präziser.",
       status: "todo",
-      note: ""
+      note: "",
+      actions: quarterActions([
+        {
+          theme: "Bewilligungsdaten persönlich sammeln",
+          tasks: [
+            "Führe {n} Debriefings mit Kunden nach Antragstellung. Deliverable: {n} erfasste Bewilligungsdaten.",
+            "Dokumentiere {n} Erfolgsquoten pro Topf aus echten Fällen. Deliverable: {n} Statistik-Einträge.",
+            "Analysiere {n} Ablehnungen im persönlichen Gespräch mit Sachbearbeitern. Deliverable: {n} kategorisierte Gründe.",
+            "Bitte {n} Kunden um Erlaubnis, ihren Fall anonymisiert auszuwerten. Deliverable: {n} Einverständnisse.",
+            "Erstelle {n} Vergleiche Topf vs. Bewilligungsquote. Deliverable: {n} Auswertungen.",
+            "Frage {n} Bestandskunden nach ihren Bewilligungserfahrungen. Deliverable: {n} Datenpunkte.",
+            "Aktualisiere {n} Match-Empfehlungen aufgrund neuer Daten. Deliverable: {n} aktualisierte Empfehlungen.",
+            "Präsentiere {n} Kennzahlen persönlich im Monatsgespräch. Deliverable: {n} gehaltene Präsentationen.",
+            "Identifiziere {n} Muster in erfolgreichen Anträgen gemeinsam mit Kunden. Deliverable: {n} dokumentierte Muster.",
+            "Review: {n} Datenpunkte auf Qualität mit Sparringspartner. Deliverable: {n} geprüfte Einträge."
+          ]
+        }
+      ])
     },
     {
       id: "moat-4",
       title: "Tiefenwissen in einer Nische",
       desc: "Statt breitem Scraping: eine Branche so tief verstehen, dass jede Antragstellung sitzt.",
       status: "todo",
-      note: ""
+      note: "",
+      actions: quarterActions([
+        {
+          theme: "Nischenwissen durch persönliche Gespräche",
+          tasks: [
+            "Führe {n} Expertengespräche in deiner Nische. Deliverable: {n} Gesprächsprotokolle.",
+            "Besuche {n} Branchenevents persönlich. Deliverable: {n} gewonnene Kontakte.",
+            "Frage {n} Praktiker nach ungeschriebenen Regeln der Branche. Deliverable: {n} dokumentierte Regeln.",
+            "Kommentiere {n} Richtlinien persönlich mit Quellenverweis. Deliverable: {n} kommentierte Richtlinien.",
+            "Teste {n} Hypothesen zu Branchenspezifika in Kundengesprächen. Deliverable: {n} validierte Annahmen.",
+            "Dokumentiere {n} Branchenspezifika, die nirgendwo öffentlich stehen. Deliverable: {n} Einträge.",
+            "Diskutiere {n} Fälle mit einem Mentor oder einer Mentorin. Deliverable: {n} Mentor-Feedbacks.",
+            "Erstelle {n} Fallbeispiele aus echten Projekten. Deliverable: {n} anonymisierte Fälle.",
+            "Halte {n} Vorträge zu deinem Nischenwissen. Deliverable: {n} gehaltene Vorträge.",
+            "Review: {n} Wissenslücken mit Sparringspartner. Deliverable: {n} Lückenliste."
+          ]
+        }
+      ])
     },
     {
       id: "moat-5",
       title: "Garantierte menschliche Erstbewertung",
       desc: "24h-Garantie für eine echte Ersteinschätzung – ein Service-Moat, den reines Scraping nicht kopieren kann.",
       status: "todo",
-      note: ""
+      note: "",
+      actions: quarterActions([
+        {
+          theme: "Persönliche 24h-Erstbewertung",
+          tasks: [
+            "Erbringe {n} persönliche Erstbewertungen in unter 24h. Deliverable: {n} Bewertungen mit Zeitstempel.",
+            "Miss {n} eigene Bearbeitungszeiten. Deliverable: {n} Zeiten unter 24h.",
+            "Frage {n} Kunden nach der Qualität deiner Bewertung. Deliverable: {n} Feedbacks (Note 1–5).",
+            "Optimiere {n} Abläufe persönlich aufgrund von Kundenfeedback. Deliverable: {n} umgesetzte Verbesserungen.",
+            "Nutze {n} persönliche Textbausteine in echten Kundengesprächen. Deliverable: {n} genutzte Bausteine mit Kundennamen.",
+            "Definiere {n} Qualitätskriterien gemeinsam mit Kunden. Deliverable: {n} kundenseitig bestätigte Kriterien.",
+            "Führe {n} Debriefings nach Bewertungen durch. Deliverable: {n} Lessons Learned.",
+            "Teste {n} Kommunikationskanäle persönlich mit Kunden. Deliverable: {n} Kanal-Tests mit Ergebnis.",
+            "Dokumentiere {n} Garantiefälle (wann 24h knapp wurde). Deliverable: {n} Analysen.",
+            "Review: {n} Verbesserungen für die nächste Woche. Deliverable: {n} priorisierte Maßnahmen."
+          ]
+        }
+      ])
     },
     {
       id: "moat-6",
       title: "Sichtbarkeit durch Bewilligungsquoten",
       desc: "Veröffentlichte Erfolgsquoten und Erfolgsgeschichten als Vertrauensanker und Content-Motor.",
       status: "todo",
-      note: ""
+      note: "",
+      actions: quarterActions([
+        {
+          theme: "Vertrauen persönlich aufbauen",
+          tasks: [
+            "Veröffentliche {n} Kennzahlen aus echten, persönlich geführten Projekten. Deliverable: {n} Veröffentlichungen mit Link.",
+            "Erstelle {n} Erfolgsgeschichten mit Einverständnis der Kunden. Deliverable: {n} freigegebene Storys.",
+            "Halte {n} Vorträge zu deinen Quoten persönlich. Deliverable: {n} gehaltene Vorträge.",
+            "Sammle {n} Testimonials persönlich. Deliverable: {n} Testimonials.",
+            "Gewinne {n} Empfehlungen durch persönliche Gespräche. Deliverable: {n} Empfehlungen.",
+            "Baue {n} Kontakte durch persönliche Events auf. Deliverable: {n} neue Kontakte.",
+            "Bitte {n} Kunden persönlich um Weiterempfehlung. Deliverable: {n} Weiterleitungen.",
+            "Teste {n} Botschaften in persönlichen Gesprächen. Deliverable: {n} Varianten mit Resonanz.",
+            "Dokumentiere {n} Reichweitenzuwächse. Deliverable: {n} Zahlen.",
+            "Review: {n} Inhalte mit Sparringspartner. Deliverable: {n} Review-Notizen."
+          ]
+        }
+      ])
     }
   ],
   checkins: [],
@@ -365,6 +467,35 @@ function currentAction(state) {
   return { milestone: active, index, total, fb: state.actionFeedback[fbKey(active.id, index)] || {}, flaggedCount: total - pool.length };
 }
 
+function currentMoatAction(state) {
+  const active = state.moats.find(m => m.status !== "done");
+  if (!active) return null;
+  const dayIndex = Math.floor((new Date().setHours(0, 0, 0, 0) - new Date("2026-12-12").getTime()) / 86400000);
+  const total = active.actions.length;
+  const pool = [];
+  for (let i = 0; i < total; i++) {
+    const fb = state.actionFeedback["moat:" + active.id + ":" + i];
+    if (!fb || !fb.flagged) pool.push(i);
+  }
+  const usable = pool.length ? pool : Array.from({ length: total }, (_, i) => i);
+  const pos = (((dayIndex + (state.actionOffset || 0)) % usable.length) + usable.length) % usable.length;
+  const index = usable[pos];
+  return { moat: active, index, total };
+}
+
+function renderMoatAction(state) {
+  const label = document.getElementById("moat-action-label");
+  const text = document.getElementById("moat-action-text");
+  const cur = currentMoatAction(state);
+  if (!cur) {
+    label.textContent = "Alle Moats erledigt";
+    text.textContent = "";
+    return;
+  }
+  label.textContent = "Moat-Aktion – " + cur.moat.title + " (" + STATUS_LABELS[cur.moat.status] + ") · Aktion " + (cur.index + 1) + " von " + cur.total;
+  text.textContent = cur.moat.actions[cur.index];
+}
+
 function renderAction(state) {
   const label = document.getElementById("action-milestone");
   const text = document.getElementById("action-text");
@@ -384,6 +515,11 @@ function renderAction(state) {
   if (input && document.activeElement !== input) input.value = cur.fb.custom || "";
 }
 
+function renderActions(state) {
+  renderAction(state);
+  renderMoatAction(state);
+}
+
 function render(state) {
   const pct = computeProgress(state);
   document.getElementById("progress-pct").textContent = pct + " %";
@@ -393,7 +529,7 @@ function render(state) {
   document.getElementById("checkin-total").textContent = new Set(state.checkins).size;
   document.getElementById("quote").textContent = "„" + quoteOfTheDay() + "“";
 
-  renderAction(state);
+  renderActions(state);
 
   const list = document.getElementById("milestone-list");
   list.innerHTML = "";
